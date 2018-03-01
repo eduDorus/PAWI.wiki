@@ -1,7 +1,7 @@
 ## Dokumentation
 
 - [ARKit Doku von Apple](https://developer.apple.com/documentation/arkit)
-- [Core ML Doku von Apple[(https://developer.apple.com/documentation/coreml)
+- [Core ML Doku von Apple](https://developer.apple.com/documentation/coreml)
 - [Vision Doku von Apple](https://developer.apple.com/documentation/vision)
 
 ## Videos
