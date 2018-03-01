@@ -10,7 +10,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Ein Set einer Cuboro Kugelbahn steht bei Herrn Thomas Koller zur Verfügung.
 
 
-## 13.03.2018 - 
+## 13.03.2018 - Sitzung
 
 ### Pendenzen
 
