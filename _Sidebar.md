@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Linksammlung]]
+- [[Arbeitsjournale]]
+  - [[Dorus|Arbeitsjournal Dorus]]
+  - [[Lucas|Arbeitsjournal Lucas]]
+- [[Protokolle]]
+- [[Statusreport]]
