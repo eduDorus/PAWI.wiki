@@ -3,3 +3,4 @@
 | 27.02.2018 | 10:00-11:00 | 1h      | S41 | Kick-Off Sitzung mit Dozent | |
 | 27.02.2018 | 11:00-12:00 | 1h      | S41 | Nachbesprechung Kick-Off Sitzung | |
 | 27.02.2018 | 13:00-14:30 | 1.5h    | S41 | Dokumentation (Vorbereitung, Aufbau) | |
+| 01.03.2018 | 09:00-12:30 | 3.5h    | S41 | Initialisierung der Dokumentation, Arbeitsjournale, Planungs- und Managementinstrumente | |
