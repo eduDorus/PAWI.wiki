@@ -12,6 +12,9 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ## 13.03.2018 - Sitzung
 
+### Offene Fragen
+- Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden.
+
 ### Pendenzen
 
 ### Entscheidungen
