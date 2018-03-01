@@ -8,3 +8,5 @@
 
 
 ## ARKit Projekte
+
+- [Github repository with sample projects](https://github.com/olucurious/Awesome-ARKit)
