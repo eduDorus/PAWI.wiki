@@ -1,9 +1,17 @@
 ## Informationen
 
 - [ARKit Doku von Apple](https://developer.apple.com/documentation/arkit)
+  - [Sample Projects/Code](https://developer.apple.com/documentation/arkit/handling_3d_interaction_and_ui_controls_in_augmented_reality) (mit Download)
 - [Core ML Doku von Apple](https://developer.apple.com/documentation/coreml)
 - [Vision Doku von Apple](https://developer.apple.com/documentation/vision)
+- [SceneKit Doku von Apple](https://developer.apple.com/scenekit/)  (ARKit baut offenbar darauf auf)
 - [cuboro Downloads](https://cuboro.ch/de/Info/Info/Downloads) (Dokumentationen/Anleitungen, Videos, Bilder)
+
+## Tutorials
+
+- [Introduction to ARKit with SceneKit](http://dayoftheindie.com/tutorials/3d-games-graphics/tutorial-intro-arkit-scenekit/)
+- [Building a simple ARKit Demo w/ SceneKit](https://www.appcoda.com/arkit-introduction-scenekit/) (Würfel platzieren)
+- [Building an AR app w/ ARKit and SceneKit](https://blog.pusher.com/building-an-ar-app-with-arkit-and-scenekit/?learn-arkit) (mit 3D Model arbeiten, importieren und so)
 
 ## Videos
 
