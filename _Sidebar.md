@@ -1,3 +1,4 @@
+**Wiki**
 - [[Home]]
 - [[Linksammlung]]
 - [[Arbeitsjournale]]
@@ -5,3 +6,8 @@
   - [[Lucas|Arbeitsjournal Lucas]]
 - [[Protokolle]]
 - [[Statusreport]]
+
+**Projects**
+- [Projektmanagement](https://github.com/eduDorus/PAWI/projects/3)
+- [Dokumentation](https://github.com/eduDorus/PAWI/projects/2)
+- [App Entwicklung](https://github.com/eduDorus/PAWI/projects/1)
