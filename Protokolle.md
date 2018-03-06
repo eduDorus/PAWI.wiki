@@ -1,7 +1,8 @@
 ## 13.03.2018 - Sitzung
 
 ### Offene Fragen
-- Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden.
+- Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden?
+- Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt? 
 
 ### Pendenzen
 
