@@ -5,6 +5,7 @@ In diesem Wiki finden sich:
 - [[Arbeitsjournale]]
 - [[Protokolle]]
 - [[Statusreports|Statusreport]]
+- [[Risikomanagement]]
 
 Das Taskmanagement wird in 3 verschiedenen GitHub Projects abgehandelt:
 - [Projektmanagement](https://github.com/eduDorus/PAWI/projects/3)
