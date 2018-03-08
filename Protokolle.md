@@ -5,6 +5,7 @@
 - Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt? 
 
 ### Pendenzen
+- Anforderungen genehmigen
 
 ### Entscheidungen
 
