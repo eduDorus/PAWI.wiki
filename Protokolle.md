@@ -2,7 +2,9 @@
 
 ### Offene Fragen
 - Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden?
-- Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt? 
+- Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt?
+- Planung / Vorgehen und Dokumentation bei explorativem Verfahren?
+- In welcher Phase läuft der Problemlösungszyklus?
 
 ### Pendenzen
 - Anforderungen genehmigen
