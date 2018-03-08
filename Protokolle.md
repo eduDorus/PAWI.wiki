@@ -11,7 +11,7 @@
 
 ### Entscheidungen
 
-### Weiteres Vorgehen
+### Weitere Arbeitsschritte
 
 ### Varia
 
