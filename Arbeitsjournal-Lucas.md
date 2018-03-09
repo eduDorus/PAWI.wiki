@@ -7,3 +7,4 @@
 | 05.03.2018 | 15:30-17:00 | 1.5h    | Steinen | Recherche | SceneKit ist ebenfalls sehr relevant (Arbeit mit 3D Objekten) |
 | 06.03.2018 | 09:30-12:30 | 3h      | S41 | Initialisierung Projektmanagement (Grobplanung), Aufbau Anforderungskatalog | 
 | 06.03.2018 | 13:30-15:00 | 1.5h    | S41 | Aufbau Anforderungskatalog | Vorgehen bei Definition von Anforderungen muss diskussiert werden (da exploratives Vorgehen) |
+| 08.03.2018 | 09:30-12:30 | 3h      | S41 | Grobkonzept und Grobplanung erstellt. Planung von Projektverlauf vertieft begutachtet |  |
