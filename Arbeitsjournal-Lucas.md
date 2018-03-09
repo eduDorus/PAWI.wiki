@@ -3,7 +3,7 @@
 | 27.02.2018 | 10:00-11:00 | 1h      | S41 | Kick-Off Sitzung mit Dozent | |
 | 27.02.2018 | 11:00-12:00 | 1h      | S41 | Nachbesprechung Kick-Off Sitzung | |
 | 27.02.2018 | 13:00-14:30 | 1.5h    | S41 | Dokumentation (Vorbereitung, Aufbau) | |
-| 01.03.2018 | 09:00-12:30 | 3.5h    | S41 | Initialisierung der Dokumentation, Arbeitsjournale, Planungs- und Managementinstrumente | |
+| 01.03.2018 | 09:30-12:30 | 3h    | S41 | Initialisierung der Dokumentation, Arbeitsjournale, Planungs- und Managementinstrumente | |
 | 05.03.2018 | 15:30-17:00 | 1.5h    | Steinen | Recherche | SceneKit ist ebenfalls sehr relevant (Arbeit mit 3D Objekten) |
 | 06.03.2018 | 09:30-12:30 | 3h      | S41 | Initialisierung Projektmanagement (Grobplanung), Aufbau Anforderungskatalog | 
 | 06.03.2018 | 13:30-15:00 | 1.5h    | S41 | Aufbau Anforderungskatalog | Vorgehen bei Definition von Anforderungen muss diskussiert werden (da exploratives Vorgehen) |
