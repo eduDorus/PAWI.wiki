@@ -7,8 +7,8 @@
 | 03  | GitHub fällt aus | 1 | 1 | 1 | lokale Kopien aller Daten | auf lokalen Kopien arbeiten und auf HSLU GitLab migrieren |
 | 04  | Anforderungen werden nicht erfüllt | 1 | 2 | 2 | regelmässiges Überprüfen / Meetings mit betreuendem Dozenten, realistische Ziele setzen | Rechtzeitige Information an Projektbeteiligte und Anpassung des Projektplans |
 | 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
-| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf wie im Marketing versprochen wird. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
-| 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad. | 2 | 3 | 3 | Problemlösungszyklus mit Swift und einer App Shell | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad der Problemlösungszyklen. | 2 | 3 | 3 | Problemlösungszyklus mit Swift und einer App Shell | Anpassung der Anforderungen und Rücksprache mit dem Auftraggeber und dem Betreuer |
 
 
 ## Legende
