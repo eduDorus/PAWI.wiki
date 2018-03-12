@@ -9,7 +9,7 @@
 | 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
 | 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
 | 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad der Problemlösungszyklen. | 2 | 3 | 3 | Problemlösungszyklus mit Swift und einer App Shell | Anpassung der Anforderungen und Rücksprache mit dem Auftraggeber und dem Betreuer |
-
+| 08  | Betas von ARKit 1.5 oder iOS 11.3 sind instabil oder ändern genutzte Funktionen | 1 | 2 | 2 | Known Issues recherchieren, Verwendung von neuen Funktionen bewusst wählen und Alternativen berücksichtigen | Issue an Apple reporten, an anderen (gleich wichtigen) Aufgaben arbeiten, alternative Methoden suchen, auf stabile Funktionen zurückgreifen |
 
 ## Legende
 - W: Wahrscheinlichkeit
@@ -21,3 +21,4 @@
 |-------|-------|-------------|
 | 06.03.2018 | Lucas | Erstellung der Tabelle mit Risiken 01-05 |
 | 10.03.2018 | Dorus | Erweiterung der Tabelle mit Risiken 06-07 |
+| 12.03.2018 | Lucas | Erweiterung mit Risiko 08 |
