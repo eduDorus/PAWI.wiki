@@ -12,19 +12,22 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - Risikioplan und Massnahmen definiert
 - Grobplanung mit Meilensteinen
 - Grundstruktur Dokumentation
-- Projektmanagement und Dateinaustausch erstellt
+- Projektmanagement und Dateienaustausch erstellt
 - Testgerät organisiert
-- Grob Recherche der Frameworks
+- Grobe Recherche der Frameworks
 - Fragestellungen für weiteres Vorgehen
 
 ## Nächste Arbeiten
 - Start Recherche der definierten Frameworks und cuboro Webkit
 - Problemstellungen definieren
-- Riskiomanagement und Massnahmen erweitern
+- Riskomanagement und Massnahmen erweitern
 
 ## Stand der Arbeit
 - Wir befinden uns aktuell im Plan jedoch muss der Projektplan noch abgenommen werden
 
 ## Top-drei Risiken und Massnahmen
-- ARKit Beta
-
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad der Problemlösungszyklen. | 2 | 3 | 3 | Problemlösungszyklus mit Swift und einer App Shell | Anpassung der Anforderungen und Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 08  | Betas von ARKit 1.5 oder iOS 11.3 sind instabil oder ändern genutzte Funktionen | 1 | 2 | 2 | Known Issues recherchieren, Verwendung von neuen Funktionen bewusst wählen und Alternativen berücksichtigen | Issue an Apple reporten, an anderen (gleich wichtigen) Aufgaben arbeiten, alternative Methoden suchen, auf stabile Funktionen zurückgreifen |
