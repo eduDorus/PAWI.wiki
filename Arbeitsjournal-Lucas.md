@@ -9,3 +9,4 @@
 | 06.03.2018 | 13:30-15:00 | 1.5h    | S41 | Aufbau Anforderungskatalog | Vorgehen bei Definition von Anforderungen muss diskussiert werden (da exploratives Vorgehen) |
 | 08.03.2018 | 09:30-12:30 | 3h      | S41 | Grobkonzept und Grobplanung erstellt. Planung von Projektverlauf vertieft begutachtet |  |
 | 12.03.2018 | 21:00-22:00 | 1h      | Steinen | Ergänzung Risikoliste, Aktualisierung Projektmanagement, Erstellung Statusreport | |
+| 13.03.2018 | 08:30-12:00 | 3.5h    | S41 | Weitere Fragestellungen, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aufgaben erfassen | |
