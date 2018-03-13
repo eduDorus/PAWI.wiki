@@ -9,4 +9,4 @@
 | 10.03.2018 | 09:00-12:00 | 3h      | Luzern | Überarbeitung der Problemstellung und Einleitung | Es muss am nächsten Meeting besprochen werden wie die Ziele definiert werden. Anforderungen und Ziele wiedersprechen sich teils. |
 | 13.03.2018 | 08:30-10:00 | 1.5h      | S41 | Besprechung aktueller Pendenzen. Vorbereitung für die Sitzung. |  |
 | 13.03.2018 | 10:00-11:00 | 1h      | S41 | Sitzung mit Herr Arnold | Alle Fragen konnten geklärt werden. |
-| 13.03.2018 | 11:00-12:15 | 1.5h      | S41 | Nachbearbeitung Sitzungsprotokoll und aufarbeitung des Grobplans. Inbetriebnahme Testgerät. | Testgerät ist mit der iCloud von Herr Arnold verbunden, wobei sich das Gerät im Activation Lock befindet. |
+| 13.03.2018 | 11:00-12:15 | 1.5h      | S41 | Nachbearbeitung Sitzungsprotokoll und aufarbeitung des Grobplans. Inbetriebnahme Testgerät. | Testgerät ist mit der iCloud von Herr Arnold verbunden, wobei sich das Gerät im Activation Lock befindet. Herr Arnold wurde über das Problem informiert. |
