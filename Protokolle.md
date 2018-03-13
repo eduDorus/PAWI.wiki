@@ -2,11 +2,11 @@
 
 ### Offene Fragen
 - Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden?
-- 
+Die Einleitung und Aufgabenstellung können aktuell so beibehalten werden und gegen Ende des Projekts genauer spezifiziert werden.
 - Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt?
--  Overlays als Anforderungen auslegen wie z.B einzelne Funktionalitäten. Grobe Anforderungen zu beginn des Projektes. Nach erkenntnisgewinn spezifizieren.
+Z.B Overlays als Anforderung definieren und im Verlauf des Problemlösungszyklus einzelne Funktionalitäten näher festlegen. Somit ergeben sich grobe Anforderungen zu beginn des Projektes und genauer spezifizierte Anforderungen nach dem Erkenntnisgewinn.
 - Planung / Vorgehen und Dokumentation bei explorativem Verfahren?
--  Ideenfindung und Ideenauswahlzusammenlegen. Verfahren einzeln dokumentieren und den erkenntnis Gewinn ausführlich vormulieren.
+Ideenfindung und Ideenauswahl zusammenlegen. Problemlösungszyklen einzeln dokumentieren und den erkenntnis Gewinn ausführlich formulieren.
 - In welcher Phase läuft der Problemlösungszyklus?
 -  Da die Ideenfindung und Ideenauswahl zusammengelegt wird ist dies ständig der Fall.
 
