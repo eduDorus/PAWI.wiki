@@ -2,27 +2,24 @@
 
 ### Offene Fragen
 - Können wir die Einleitung und Aufgabenstellung in der erhaltenen Form verwenden?
-Die Einleitung und Aufgabenstellung können aktuell so beibehalten werden und gegen Ende des Projekts genauer spezifiziert werden.
+  - Die Einleitung und Aufgabenstellung können aktuell so beibehalten werden und gegen Ende des Projekts genauer spezifiziert werden.
 - Wie werden die funktionalen Anforderungen im explorativem Verfahren gehandhabt?
-Z.B Overlays als Anforderung definieren und im Verlauf des Problemlösungszyklus einzelne Funktionalitäten näher festlegen. Somit ergeben sich grobe Anforderungen zu beginn des Projektes und genauer spezifizierte Anforderungen nach dem Erkenntnisgewinn.
+  - Z.B Overlays als Anforderung definieren und im Verlauf des Problemlösungszyklus einzelne Funktionalitäten näher festlegen. Somit ergeben sich grobe Anforderungen zu beginn des Projektes und genauer spezifizierte Anforderungen nach dem Erkenntnisgewinn.
 - Planung / Vorgehen und Dokumentation bei explorativem Verfahren?
-Ideenfindung und Ideenauswahl zusammenlegen. Problemlösungszyklen einzeln dokumentieren und den erkenntnis Gewinn ausführlich formulieren.
+  - Ideenfindung und Ideenauswahl zusammenlegen. Problemlösungszyklen einzeln dokumentieren und den Erkenntnisgewinn ausführlich formulieren.
 - In welcher Phase läuft der Problemlösungszyklus?
 -  Da die Ideenfindung und Ideenauswahl zusammengelegt wird ist dies ständig der Fall.
 
 ### Pendenzen
 - Problemsstellung / Anforderungen genehmigen
 
-### Entscheidungen
-- Technisch ist eher wichtig
-
 ### Weitere Arbeitsschritte
-- Das SceneKit eignet sich für 3D Objekte und das SpriteKit für 2D Flächen. Welche der beiden Frameworks kann ein virtuelles Overlay auf einem physichen Würfel erzeugen?
+- Das SceneKit eignet sich für 3D Objekte und das SpriteKit für 2D Flächen. Welche der beiden Frameworks kann ein virtuelles Overlay auf einem physichen Würfel erzeugen. Wie können physische Körper als virtuelle Objekte modeliert werden.
 
 ### Varia
-- öfters Prototypen oder ähnliches kommunizieren
-- Overlay ist wichtig
-- Fragestellungen zukommen lassen
+- Öfters Prototypen oder ähnliches kommunizieren
+- Ein Overlay auf einem Würfel erzeugen ist aktuell priorisiert
+- Die Technischenaskpekte und Umsetzung stehen im Vordergrund 
 
 ## 27.02.2018 - Kick-Off Meeting
 
