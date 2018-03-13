@@ -8,7 +8,7 @@
 - Planung / Vorgehen und Dokumentation bei explorativem Verfahren?
   - Ideenfindung und Ideenauswahl zusammenlegen. Problemlösungszyklen einzeln dokumentieren und den Erkenntnisgewinn ausführlich formulieren.
 - In welcher Phase läuft der Problemlösungszyklus?
--  Da die Ideenfindung und Ideenauswahl zusammengelegt wird ist dies ständig der Fall.
+  - Da die Ideenfindung und Ideenauswahl zusammengelegt wird ist dies ständig der Fall.
 
 ### Pendenzen
 - Problemsstellung / Anforderungen genehmigen
