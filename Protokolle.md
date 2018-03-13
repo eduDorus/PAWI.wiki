@@ -27,7 +27,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
 - Wie kann ein Overlay auf einem physischen Würfel erzeugt werden?
- - Das SceneKit eignet sich für 3D Objekte und das SpriteKit für 2D Flächen. Welches ist passender?
+  - Das SceneKit eignet sich für 3D Objekte und das SpriteKit für 2D Flächen. Welches ist passender?
 - Wie können physische Körper als virtuelle Objekte modeliert werden?
 
 ### Varia
