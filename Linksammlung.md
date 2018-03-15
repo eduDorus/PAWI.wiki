@@ -14,6 +14,7 @@
 - [Building a simple ARKit Demo w/ SceneKit](https://www.appcoda.com/arkit-introduction-scenekit/) (Würfel platzieren)
 - [Building an AR app w/ ARKit and SceneKit](https://blog.pusher.com/building-an-ar-app-with-arkit-and-scenekit/?learn-arkit) (mit 3D Model arbeiten, importieren und so)
 - [ARKit Medium Artikel von Dawson Mark](https://blog.markdaws.net/@dawson.mark)
+- [ARKit: Objekt auf Fläche platzieren](https://machinethinks.com/arkit-detecting-planes-and-placing-objects/), Schritt für Schritt Tutorial mit etwas Erklärungen ([Code auf GitHub](https://machinethinks.com/arkit-detecting-planes-and-placing-objects/))
 
 ## Videos
 
