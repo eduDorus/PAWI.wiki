@@ -36,3 +36,4 @@
 - [Language Rankings](http://redmonk.com/sogrady/2018/03/07/language-rankings-1-18/) (Swift löst Objective-C ab)
 - [ARKitCreators Subreddit](https://www.reddit.com/r/ARKitCreators/)
 - [Turi Create](https://github.com/apple/turicreate) (einfach selber ML Models kreieren für Verwendung in iOS)
+- [Awesome Core ML Models](https://github.com/likedan/Awesome-CoreML-Models) (GitHub Sammlung)
