@@ -29,7 +29,11 @@
 ## ARKit Projekte
 
 - [Github repository with sample projects](https://github.com/olucurious/Awesome-ARKit)
-- [ARKit mit Vision verbessern](https://blog.novoda.com/arkit-coreml/) (Topfpflanze "eingittern")
+- [ARExperiment](https://github.com/novoda/ios-demos/tree/master/ARExperiment), 4-teiliger Beitrag zu ARKit:
+  - [Getting started](https://blog.novoda.com/getting-started-with-arkit/)
+  - [Designing for AR](https://blog.novoda.com/designing-for-ar-with-arkit/)
+  - [Making ARKit more precise w/ CoreML](https://blog.novoda.com/arkit-coreml/) (Topfpflanze "eingittern")
+  - [AR Testing w/ ARKit](https://blog.novoda.com/augmented-reality-testing-with-arkit/)
 
 ## Diverses
 
