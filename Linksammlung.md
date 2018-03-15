@@ -29,6 +29,7 @@
 ## ARKit Projekte
 
 - [Github repository with sample projects](https://github.com/olucurious/Awesome-ARKit)
+- [ARKit mit Vision verbessern](https://blog.novoda.com/arkit-coreml/) (Topfpflanze "eingittern")
 
 ## Diverses
 
