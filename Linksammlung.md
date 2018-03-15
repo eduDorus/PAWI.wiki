@@ -5,6 +5,7 @@
 - [Core ML Doku von Apple](https://developer.apple.com/documentation/coreml)
 - [Vision Doku von Apple](https://developer.apple.com/documentation/vision)
 - [SceneKit Doku von Apple](https://developer.apple.com/scenekit/)  (ARKit baut offenbar darauf auf)
+- [ARKit Dev](https://arkitdev.co/) (Sammlung von Tutorials, Dokus, Projekte, ...)
 - [cuboro Downloads](https://cuboro.ch/de/Info/Info/Downloads) (Dokumentationen/Anleitungen, Videos, Bilder)
 
 ## Tutorials
