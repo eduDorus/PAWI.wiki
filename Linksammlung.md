@@ -13,6 +13,7 @@
 - [Introduction to ARKit with SceneKit](http://dayoftheindie.com/tutorials/3d-games-graphics/tutorial-intro-arkit-scenekit/)
 - [Building a simple ARKit Demo w/ SceneKit](https://www.appcoda.com/arkit-introduction-scenekit/) (Würfel platzieren)
 - [Building an AR app w/ ARKit and SceneKit](https://blog.pusher.com/building-an-ar-app-with-arkit-and-scenekit/?learn-arkit) (mit 3D Model arbeiten, importieren und so)
+- [ARKit Medium Artikel von Dawson Mark](https://blog.markdaws.net/@dawson.mark)
 
 ## Videos
 
