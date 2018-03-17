@@ -10,3 +10,5 @@
 | 08.03.2018 | 09:30-12:30 | 3h      | S41 | Grobkonzept und Grobplanung erstellt. Planung von Projektverlauf vertieft begutachtet |  |
 | 12.03.2018 | 21:00-22:00 | 1h      | Steinen | Ergänzung Risikoliste, Aktualisierung Projektmanagement, Erstellung Statusreport | |
 | 13.03.2018 | 08:30-12:00 | 3.5h    | S41 | Weitere Fragestellungen, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aufgaben erfassen | |
+| 15.03.2018 | 09:30-12:00 | 2.5h    | S41 | Vorbereitung und Start Prototyp mit SceneKit | SceneKit und ARKit sind bereits gut/stark verknüpft |
+| 16.03.2018 | 09:00-11:00 | 2h    | Steinen | Arbeit an SceneKit Prototyp (3D Würfel erstellen, in Umgebung auf Flächen platzieren) | |
