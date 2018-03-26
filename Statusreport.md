@@ -5,6 +5,23 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
+# Statusreport vom 26.03.2018
+
+## Ausgeführte Arbeiten
+- 
+
+## Nächste Arbeiten
+- 
+- Riskomanagement und Massnahmen erweitern
+
+## Stand der Arbeit
+- 
+
+## Top-drei Risiken und Massnahmen
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+
+
 # Statusreport vom 12.03.2018
 
 ## Ausgeführte Arbeiten
