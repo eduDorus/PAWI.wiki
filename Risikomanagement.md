@@ -8,7 +8,7 @@
 | 04  | Anforderungen werden nicht erfüllt | 1 | 2 | 2 | regelmässiges Überprüfen / Meetings mit betreuendem Dozenten, realistische Ziele setzen | Rechtzeitige Information an Projektbeteiligte und Anpassung des Projektplans |
 | 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
 | 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
-| 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad der Problemlösungszyklen. | 2 | 3 | 6 | Genügend Zeit bei den ersten Problemlösungszyklen definieren | Anpassung der Anforderungen und Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 07  | Beschränkte Erfahrung mit iOS und Swift erhöht die Zeit der Evaluation und gefärdet somit den tiefe Grad der Problemlösungszyklen. | 1 | 3 | 3 | Genügend Zeit bei den ersten Problemlösungszyklen definieren | Anpassung der Anforderungen und Rücksprache mit dem Auftraggeber und dem Betreuer |
 | 08  | Betas von ARKit 1.5 oder iOS 11.3 sind instabil oder ändern genutzte Funktionen | 1 | 2 | 2 | Known Issues recherchieren, Verwendung von neuen Funktionen bewusst wählen und Alternativen berücksichtigen | Issue an Apple reporten, an anderen (gleich wichtigen) Aufgaben arbeiten, alternative Methoden suchen, auf stabile Funktionen zurückgreifen |
 | 09  | Leistung der (Test)Geräte nicht ausreichend | 1 | 2 | 2 | Technologische Anforderungen (welche Generation von iPhones/iPads) in der Recherche berücksichtigen, beim Bau von Prototypen Zeit einplanen zu Performance Tests | Code/Methoden optimieren, alternative Lösungen weiterverfolgen |
 | 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
@@ -24,4 +24,5 @@
 | 06.03.2018 | Lucas | Erstellung der Tabelle mit Risiken 01-05 |
 | 10.03.2018 | Dorus | Erweiterung um Risiken 06-07 |
 | 12.03.2018 | Lucas | Erweiterung um Risiken 08-09 |
-| 26.03.2018 | Lucas & Dorus | Erweiterung um Risik0 10 |
+| 26.03.2018 | Lucas & Dorus | Erweiterung um Risiko 10 |
+| 26.03.2018 | Dorus | Risiko 07 W heruntergestuft von 2 auf 1 |
