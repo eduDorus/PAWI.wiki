@@ -8,10 +8,13 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 # Statusreport vom 26.03.2018
 
 ## Ausgeführte Arbeiten
-- 
+- iOS 10.3 Beta auf das Testgerät installiert
+- Diverse Projekte für ARKit 1.5 ausprobiert
+- Cuboro Elemente besorgt
+- Versuch eine Fläche des Cuboro Elements zu erkennen
 
 ## Nächste Arbeiten
-- 
+- Anforderungen näher spezifizieren
 - Riskomanagement und Massnahmen erweitern
 
 ## Stand der Arbeit
