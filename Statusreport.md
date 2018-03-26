@@ -14,15 +14,19 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - Versuch eine Fläche des Cuboro Elements zu erkennen
 
 ## Nächste Arbeiten
+- Versuch die 3D Modelle von Cuboro als AR Applikation zu realisieren
 - Anforderungen näher spezifizieren
 - Riskomanagement und Massnahmen erweitern
 
 ## Stand der Arbeit
-- 
+- Die definierten Versuche wurden durchgeführt. Wir befinden uns aktuell im Plan.
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
 |-----|--------------|---|---|--------|------------|----------|
+| 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
+| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
 
 
 # Statusreport vom 12.03.2018
