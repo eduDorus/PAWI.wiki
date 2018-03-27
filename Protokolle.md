@@ -3,7 +3,7 @@
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Vorschlag: Mehrere cuboro Elemente modellieren und eine einfach Bahn vordefinieren und augmentieren. Zweiter Schritt besteht darin mit der augmentierten Bahn zu interagieren.
+- Vorschlag: Mehrere cuboro Elemente modellieren und eine einfache Bahn vordefinieren und augmentieren. Zweiter Schritt besteht darin mit der augmentierten Bahn zu interagieren.
 - zu bearbeitende Themen:
   - Würfel/Bahn modellieren: lässt sich cuboro-Webkit Export nutzen? Ansonsten cuboro anfragen (via Herr Koller), oder dann selber Wege zur Modellierung finden.
   - virtuelles Modell einer Bahn auf einen Tisch projizieren
