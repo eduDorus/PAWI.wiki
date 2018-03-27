@@ -3,10 +3,10 @@
 Anwesend:
 
 ### Fragen
-- 
+- Soll der Fokus im Projekt mehr auf die Erkennung einer physischen Bahen oder dem Augmentieren einer Bahn gelegt weren?
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- 
+- Mehere Cuboro Elemente modellieren und eine einfach Bahn vordefinieren und augmentieren. Zweiter Schritt besteht darin mit der augmentierten Bahn zu interagieren.
 
 ### Varia
 - 
