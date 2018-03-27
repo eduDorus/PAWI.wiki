@@ -3,7 +3,7 @@ Wiki zur PAWI Arbeit von Dorus Janssens und Lucas Schnüriger im FS 2018 an der 
 In diesem Wiki finden sich:
 - [[Linksammlungen|Linksammlung]]
 - [[Arbeitsjournale]]
-- [[Protokolle]]
+- [[Protokolle]] zu den Sitzungen
 - [[Statusreports|Statusreport]]
 - [[Risikomanagement]]
 
