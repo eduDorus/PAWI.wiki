@@ -7,9 +7,9 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - zu bearbeitende Themen:
   - Würfel/Bahn modellieren: lässt sich cuboro-Webkit Export nutzen? Ansonsten cuboro anfragen (via Herr Koller), oder dann selber Wege zur Modellierung finden.
   - virtuelles Modell einer Bahn auf einen Tisch projizieren
-  - erkennen ob an einer bestimmten Stelle ein Würfel steht oder nicht
-  - Bahn parallel mit ARKit physisch aufbauen
   - AR Bauanleitung einer Bahn mit schrittweisem Aufbau
+  - erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+  - mittels Touchgesten virtuelle Objekte drehen
 
 ### Varia
 - Herr Arnold stets in CC nehmen bei Mails
