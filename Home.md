@@ -7,5 +7,5 @@ In diesem Wiki finden sich:
 - [[Statusreports|Statusreport]]
 - [[Risikomanagement]]
 
-Das gesamte Taskmanagement in folgendem GitHub Project abgehandelt:
+Das gesamte Taskmanagement wird mit Issues und in folgendem GitHub Project abgehandelt:
 - [Projektmanagement](https://github.com/eduDorus/PAWI/projects/3)
