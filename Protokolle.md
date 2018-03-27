@@ -1,15 +1,23 @@
 ## 27.03.2018 - Sitzung
 
-Anwesend:
-
-### Fragen
-- Soll der Fokus im Projekt mehr auf die Erkennung einer physischen Bahen oder dem Augmentieren einer Bahn gelegt weren?
+Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Mehere Cuboro Elemente modellieren und eine einfach Bahn vordefinieren und augmentieren. Zweiter Schritt besteht darin mit der augmentierten Bahn zu interagieren.
+- Vorschlag: Mehrere cuboro Elemente modellieren und eine einfach Bahn vordefinieren und augmentieren. Zweiter Schritt besteht darin mit der augmentierten Bahn zu interagieren.
+- zu bearbeitende Themen:
+  - Würfel/Bahn modellieren: lässt sich cuboro-Webkit Export nutzen? Ansonsten cuboro anfragen (via Herr Koller), oder dann selber Wege zur Modellierung finden.
+  - virtuelles Modell einer Bahn auf einen Tisch projizieren
+  - erkennen ob an einer bestimmten Stelle ein Würfel steht oder nicht
+  - Bahn parallel mit ARKit physisch aufbauen
+  - AR Bauanleitung einer Bahn mit schrittweisem Aufbau
 
 ### Varia
-- 
+- Herr Arnold stets in CC nehmen bei Mails
+- Herr Koller anfragen wegen Kontakt zu cuboro: für 3D Modelle der Würfel
+- Versuche konkret dokumentieren: detailliert die Erkenntnisse, Versuche und Zwischenschritte festhalten; mit Screenshots, Codeausschnitten, Verweise auf Doku; im Hinterkopf behalten, dass damit jemand daran weiterarbeiten könnte, nachvollziehbar machen wieso welche Schritte genommen wurden; was wäre sonst noch möglich, Ausblick, alternative Möglichkeiten die nicht weiterverfolgt wurden
+- Der Haupttreiber dieser Arbeit ist technisch, _nicht_ Business-Case
+- Mail an Herr Arnold, wenn im GitHub Projects die Versuche erfasst sind
+- Verweise auf die Projekte, die als Grundlage dienten, sollen im Repo enthalten sein; an passender Stelle (Readme, direkt im Code) erwähnen
 
 
 ## 13.03.2018 - Sitzung
