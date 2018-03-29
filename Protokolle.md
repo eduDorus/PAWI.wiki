@@ -5,7 +5,7 @@ Anwesend:
 ### Fragen
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Arbeitsschritt gleich priorisieren lassen
+- Arbeitsschritte gleich priorisieren lassen
 
 ### Varia
 
