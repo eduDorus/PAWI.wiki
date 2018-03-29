@@ -1,3 +1,15 @@
+## 10.04.2018 - Sitzung
+
+Anwesend:
+
+### Fragen
+
+### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+- Arbeitsschritt gleich priorisieren lassen
+
+### Varia
+
+
 ## 27.03.2018 - Sitzung
 
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
