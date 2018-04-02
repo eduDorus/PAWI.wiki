@@ -11,11 +11,12 @@
 | 12.03.2018 | 21:00-22:00 | 1h      | Steinen | Ergänzung Risikoliste, Aktualisierung Projektmanagement, Erstellung Statusreport | |
 | 13.03.2018 | 08:30-12:00 | 3.5h    | S41 | Weitere Fragestellungen, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aufgaben erfassen | |
 | 15.03.2018 | 09:30-12:00 | 2.5h    | S41 | Vorbereitung und Start Prototyp mit SceneKit | SceneKit und ARKit sind bereits gut/stark verknüpft |
-| 16.03.2018 | 09:00-11:00 | 2h    | Steinen | Arbeit an SceneKit Prototyp (3D Würfel erstellen, in Umgebung auf Flächen platzieren) | |
+| 16.03.2018 | 09:00-11:00 | 2h      | Steinen | Arbeit an SceneKit Prototyp (3D Würfel erstellen, in Umgebung auf Flächen platzieren) | |
 | 20.03.2018 | 09:30-11:00 | 1.5h    | Steinen | Arbeit an SceneKit Prototyp (Würfel mit Touchevent wählen und hervorheben) 
 | 22.03.2018 | 09:30-12:00 | 2.5h    | S41 | Besprechnung der erreichten Ergebnisse, Austausch von Gelerntem, Diskussion weitere Schritte, 
 | 23.03.2018 | 10:00-11:00 | 1h      | Steinen | Recherche ARKit Framework, in Doku festhalten | Versuche mit ARHitTestResult machen um die Möglichkeiten auszuloten |
 | 26.03.2018 | 16:30-20:00 | 3.5h    | Steinen | Arbeit an SceneKit Prototyp (verschiedene Methoden 3D Würfel präzis in den Raum oder auf Fläche zu platzieren) |
 | 27.03.2018 | 08:30-12:00 | 3.5h    | S41 | Diskussion Ergebnisse, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aktualisierung Projektmanagement | |
 | 28.03.2018 | 17:00-18:30 | 1.5h    | Steinen | Einrichtung um Swift-Codeblöcke in LaTeX Dokumentation nutzen zu können | |
-| 01.04.2018 | 16:00-18:00 | 2h    | Steinen | Dokumentieren der bisherigen Versuche | |
+| 01.04.2018 | 16:00-18:00 | 2h      | Steinen | Dokumentieren der bisherigen Versuche | |
+| 02.04.2018 | 15:00-17:30 | 2.5h    | Steinen | Dokumentieren der bisherigen Versuche und ARKit Grundlagen | |
