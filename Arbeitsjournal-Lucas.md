@@ -20,3 +20,6 @@
 | 28.03.2018 | 17:00-18:30 | 1.5h    | Steinen | Einrichtung um Swift-Codeblöcke in LaTeX Dokumentation nutzen zu können | |
 | 01.04.2018 | 16:00-18:00 | 2h      | Steinen | Dokumentieren der bisherigen Versuche | |
 | 02.04.2018 | 15:00-17:30 | 2.5h    | Steinen | Dokumentieren der bisherigen Versuche und ARKit Grundlagen | |
+| 03.04.2018 | 09:00-11:30 | 2.5h    | S41 | Arbeit an Prototyp zur Darstellung und Platzierung einer Kugelbahn | Da noch keine 3D-Daten der Würfel vorhanden vorerst mit einfachen Würfeln als Platzhalter |
+| 03.04.2018 | 13:00-15:00 | 2h    | S41 | Arbeit an Prototyp zur Darstellung und Platzierung einer Kugelbahn | |
+
