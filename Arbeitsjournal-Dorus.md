@@ -20,8 +20,8 @@
 | 06.04.2018 | 13:30-17:00 | 3.5h      | Luzern | Erkennung von Flächen und hinzufügen von SceneKit Objekten. |  |
 | 07.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Implementieren von Tap- und Swipegesten. |  |
 | 07.04.2018 | 13:30-15:30 | 2h      | Luzern | Recherche wie ein Objekt relativ zur Kamera gedreht werden kann. |  |
-| 08.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Erste Implementation um Objekte relativ zur Kamera zu drehen. |  |
-| 08.04.2018 | 13:00-15:00 | 2h      | Luzern | Verbesserung der Implementation und hinzufügen von DoubleTap und LongPress um Objekte hinzuzufügen |  |
+| 08.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Erste Implementation um Objekte relativ zur Kamera zu drehen. Verbesserung der Implementation von "DoubleTap" und "LongPress" Gesten um Objekte hinzuzufügen/löschen |  |
+| 08.04.2018 | 13:00-15:00 | 2h      | Luzern | Recherche |  |
 | 09.04.2018 | 08:00-12:00 | 4h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 13:00-14:00 | 1h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
