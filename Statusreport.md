@@ -30,6 +30,36 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 | 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
 
 
+# Statusreport vom 09.04.2018
+
+## Ausgeführte Arbeiten
+- AR Bauanleitung einer Kugelbahn mit schrittweiser Anleitung
+- Mittels Touchgesten mit virtuellen Objekten interagieren
+- Virtuelles Modell einer Kugelbahn auf einen Tisch projizieren
+- Konzept zur erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- Meilensteinliste angepasst
+
+### Nachträglich dokumentiert
+- Ein Overlay über einen einzelnen Würfel machen mit SceneKit
+- Einen virtuellen Würfel auf einer physischen Fläche darstellen und mit ihm interagieren.
+- Einen einzelnen physischen Würfel digital als virtuelles Objekt erfassen
+- Ein Overlay über eine einzelne Würfelfläche machen mit SpriteKit
+
+## Nächste Arbeiten
+- Umsetzung zur erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- Schrittweiser Aufbau einer augmentierten Bahn indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann. 
+
+## Stand der Arbeit
+- 
+
+## Top-drei Risiken und Massnahmen
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+| 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Toleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
+| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
+
+
 # Statusreport vom 12.03.2018
 
 ## Ausgeführte Arbeiten
