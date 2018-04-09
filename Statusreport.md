@@ -5,31 +5,6 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
-# Statusreport vom 26.03.2018
-
-## Ausgeführte Arbeiten
-- iOS 10.3 Beta auf das Testgerät installiert
-- Diverse (Demo-)Projekte für ARKit 1.5 ausprobiert
-- Cuboro Elemente besorgt
-- Versuch eine Fläche des Cuboro Elements zu erkennen
-- Versuch SceneKit-Würfel in AR per Tap hervorzuheben
-- Versuch mit SceneKit-Würfeln ein Overlay manuell auf einen physischen Würfel zu legen
-
-## Nächste Arbeiten
-- Versuch die 3D Modelle von Cuboro in SceneKit zu modellieren und als AR Applikation zu realisieren
-- Anforderungen näher spezifizieren
-
-## Stand der Arbeit
-- Die definierten Versuche wurden durchgeführt und neue Erkenntnisse gewonnen. Jedoch haben wir keinen Durchbruch bei Erkennung und Augmentierung (Overlay) erzielt.
-
-## Top-drei Risiken und Massnahmen
-| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
-|-----|--------------|---|---|--------|------------|----------|
-| 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Toleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
-| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
-| 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
-
-
 # Statusreport vom 09.04.2018
 
 ## Ausgeführte Arbeiten
@@ -51,6 +26,31 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 
 ## Stand der Arbeit
 - 
+
+## Top-drei Risiken und Massnahmen
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+| 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Toleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
+| 06  | Frameworks weisen nicht die funktionalen Anforderungen auf die im Marketing versprochen werden. | 1 | 3 | 3 | Mittels Problemlösungszyklen die Funktionalität überprüfen und verifizieren | Rücksprache mit dem Auftraggeber und dem Betreuer |
+| 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
+
+
+# Statusreport vom 26.03.2018
+
+## Ausgeführte Arbeiten
+- iOS 10.3 Beta auf das Testgerät installiert
+- Diverse (Demo-)Projekte für ARKit 1.5 ausprobiert
+- Cuboro Elemente besorgt
+- Versuch eine Fläche des Cuboro Elements zu erkennen
+- Versuch SceneKit-Würfel in AR per Tap hervorzuheben
+- Versuch mit SceneKit-Würfeln ein Overlay manuell auf einen physischen Würfel zu legen
+
+## Nächste Arbeiten
+- Versuch die 3D Modelle von Cuboro in SceneKit zu modellieren und als AR Applikation zu realisieren
+- Anforderungen näher spezifizieren
+
+## Stand der Arbeit
+- Die definierten Versuche wurden durchgeführt und neue Erkenntnisse gewonnen. Jedoch haben wir keinen Durchbruch bei Erkennung und Augmentierung (Overlay) erzielt.
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
