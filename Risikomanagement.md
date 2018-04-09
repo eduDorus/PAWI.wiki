@@ -12,7 +12,7 @@
 | 08  | Betas von ARKit 1.5 oder iOS 11.3 sind instabil oder ändern genutzte Funktionen | 1 | 2 | 2 | Known Issues recherchieren, Verwendung von neuen Funktionen bewusst wählen und Alternativen berücksichtigen | Issue an Apple reporten, an anderen (gleich wichtigen) Aufgaben arbeiten, alternative Methoden suchen, auf stabile Funktionen zurückgreifen |
 | 09  | Leistung der (Test)Geräte nicht ausreichend | 1 | 2 | 2 | Technologische Anforderungen (welche Generation von iPhones/iPads) in der Recherche berücksichtigen, beim Bau von Prototypen Zeit einplanen zu Performance Tests | Code/Methoden optimieren, alternative Lösungen weiterverfolgen |
 | 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
-| 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 3 | 6 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
+| 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 2 | 4 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
 
 ## Legende
 - W: Wahrscheinlichkeit
