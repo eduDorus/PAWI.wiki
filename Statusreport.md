@@ -15,11 +15,7 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
   - Konzept zur Erkennung ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
 - Meilensteinliste angepasst
 - Kontaktaufnahme mit Herrn Koller bezüglich der 3D Modelle von cuboro
-
-#### Nachträglich dokumentiert
-- Ein Overlay über einen einzelnen Würfel machen mit SceneKit
-- Einen virtuellen Würfel auf einer physischen Fläche darstellen und mit ihm interagieren
-- Einen einzelnen physischen Würfel digital als virtuelles Objekt erfassen
+- vorherige Prototypen nachträglich dokumentiert
 
 ## Nächste Arbeiten
 - Umsetzung zur Erkennung, ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
