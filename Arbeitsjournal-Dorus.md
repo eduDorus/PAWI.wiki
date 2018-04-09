@@ -14,3 +14,13 @@
 | 20.03.2018 | 08:30-12:00 | 3.5h      | Luzern | Diverse Projekte für ARKit 1.5 ausprobiert. Vertikale Flächen werden noch nicht sehr gut erkannt. |  |
 | 22.03.2018 | 09:00-12:15 | 3.25h      | S41 | Cuboro Elemente besorgt. Erste versuche mit Cuboro Elemente. | 1 x ganzes Cuboro Element ausgelehnt. |
 | 26.03.2018 | 09:00-13:00 | 4h      | Luzern | Versuch eine Fläche des Cuboro Elements zu erkennen. Weitere Recherche im Internet wie dieses Problem bereits gelöst wurde. Statusprotokoll erstellt. |  |
+| 29.03.2018 | 08:45-12:15 | 3.5h      | S41 | Besprechung aktueller Pendenzen. Vorbereitung für die Sitzung. Meeting mit Herr Arnold. Planung und zuweisen der Tasks. |  |
+| 03.04.2018 | 09:15-13:00 | 3.25h      | Luzern | Prototyp initialisierung mit Swift. Anbindung der SceneView zum ViewController. |  |
+| 05.04.2018 | 09:15-12:00 | 2.25h      | S41 | Codereview von Beispielprojekt wie Gesten mir SceneKit genutzt werden. Besprechung aktueller Pendenzen. |  |
+| 06.04.2018 | 13:30-17:00 | 3.5h      | Luzern |  |  |
+| 07.04.2018 | 09:30-12:00 | 2.5h      | Luzern |  |  |
+| 07.04.2018 | 13:30-16:30 | 3h      | Luzern |  |  |
+| 08.04.2018 | 09:30-12:00 | 2.5h      | Luzern |  |  |
+| 08.04.2018 | 13:00-15:00 | 2h      | Luzern |  |  |
+| 09.04.2018 | 08:00-12:00 | 4h      | Luzern |  |  |
+| 09.04.2018 | 13:00-14:00 | 1h      | Luzern |  |  |
