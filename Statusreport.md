@@ -11,21 +11,23 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - AR Bauanleitung einer Kugelbahn mit schrittweiser Anleitung
 - Mittels Touchgesten mit virtuellen Objekten interagieren
 - Virtuelles Modell einer Kugelbahn auf einen Tisch projizieren
-- Konzept zur erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- Konzept zur Erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
 - Meilensteinliste angepasst
+- Kontaktaufnahme mit Herrn Koller bezüglich der 3D Modelle von cuboro.
 
-### Nachträglich dokumentiert
+#### Nachträglich dokumentiert
 - Ein Overlay über einen einzelnen Würfel machen mit SceneKit
 - Einen virtuellen Würfel auf einer physischen Fläche darstellen und mit ihm interagieren.
 - Einen einzelnen physischen Würfel digital als virtuelles Objekt erfassen
 - Ein Overlay über eine einzelne Würfelfläche machen mit SpriteKit
 
 ## Nächste Arbeiten
-- Umsetzung zur erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
-- Schrittweiser Aufbau einer augmentierten Bahn indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann. 
+- Umsetzung zur Erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- Schrittweiser Aufbau einer augmentierten Bahn indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann.
+- 3D Modelle aus externer Datei in SceneKit nutzen 
 
 ## Stand der Arbeit
-- 
+- Drei der vier definierten Arbeiten konnten erfolgreich abgeschlossen werden. Das Verfahren um zu überprüfen ob sich ein physiches Element in einer augmentierten Bounding Box befindet wurde konzeptionell erarbeitet.
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
