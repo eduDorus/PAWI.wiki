@@ -1,33 +1,37 @@
 # Inhalt des Reports
-Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden voraussichtlich zweiwöchentlich statt. Dazu ist dem Dozierenden regelmässig am Vorabend einer Besprechung ein kurzer Status-Report (maximal 1 Seite) zukommen zu lassen, welcher stichwortartig über folgende drei Punkte Auskunft gibt:
+Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden voraussichtlich zweiwöchentlich statt. Dazu ist dem Dozierenden regelmässig am Vorabend einer Besprechung ein kurzer Status-Report (maximal 1 Seite) zukommen zu lassen, welcher stichwortartig über folgende drei Punkte Auskunft gibt:
 
-1. Welche Arbeiten wurden in der letzten Berichtsperiode ausgeführt, welche Arbeiten sind für die nächste Periode vorgesehen
-2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
+1. Welche Arbeiten wurden in der letzten Berichtsperiode ausgeführt, welche Arbeiten sind für die nächste Periode vorgesehen
+2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
 # Statusreport vom 09.04.2018
 
 ## Ausgeführte Arbeiten
-- AR Bauanleitung einer Kugelbahn mit schrittweiser Anleitung
-- Mittels Touchgesten mit virtuellen Objekten interagieren
-- Virtuelles Modell einer Kugelbahn auf einen Tisch projizieren
-- Konzept zur Erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- Prototypen:
+  - Virtuelles Modell einer Kugelbahn auf einen Tisch projizieren
+  - AR Bauanleitung einer Kugelbahn mit schrittweiser Anleitung (Schritte nur ebenenweise)
+  - Mittels Touchgesten mit virtuellen Objekten interagieren
+  - Konzept zur Erkennung ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
 - Meilensteinliste angepasst
-- Kontaktaufnahme mit Herrn Koller bezüglich der 3D Modelle von cuboro.
+- Kontaktaufnahme mit Herrn Koller bezüglich der 3D Modelle von cuboro
 
 #### Nachträglich dokumentiert
 - Ein Overlay über einen einzelnen Würfel machen mit SceneKit
-- Einen virtuellen Würfel auf einer physischen Fläche darstellen und mit ihm interagieren.
+- Einen virtuellen Würfel auf einer physischen Fläche darstellen und mit ihm interagieren
 - Einen einzelnen physischen Würfel digital als virtuelles Objekt erfassen
-- Ein Overlay über eine einzelne Würfelfläche machen mit SpriteKit
 
 ## Nächste Arbeiten
-- Umsetzung zur Erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
-- Schrittweiser Aufbau einer augmentierten Bahn indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann.
-- 3D Modelle aus externer Datei in SceneKit nutzen 
+- Umsetzung zur Erkennung, ob sich innerhalb einer Bounding Box ein physischer Würfel befindet
+- AR Bauanleitung einer Kugelbahn Würfel-für-Würfel (Fortsetzung vom Prototyp zur Bauanleitung)
+- Schrittweiser Aufbau einer augmentierten Bahn durch den Benutzer indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann
+- 3D Modelle aus externer Datei in SceneKit nutzen
+- Lösungsvorschläge für Umsetzung Demo-App erarbeiten
 
 ## Stand der Arbeit
-- Drei der vier definierten Arbeitspakete konnten erfolgreich abgeschlossen werden. Das Verfahren um zu prüfen ob sich ein physiches Element in einer augmentierten Bounding Box befindet wurde konzeptionell erarbeitet.
+- Zwei der vier definierten Prototypen konnten erfolgreich abgeschlossen werden
+  - Die AR Bauanleitung ist ebenenweise und nicht Würfel-für-Würfel, es fehlt noch ein entsprechender Algorithmus
+  - Das Verfahren um zu prüfen ob sich ein physisches Element in einer augmentierten Bounding Box befindet wurde konzeptionell erarbeitet
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
