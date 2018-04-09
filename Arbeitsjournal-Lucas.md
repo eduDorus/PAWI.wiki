@@ -23,3 +23,7 @@
 | 03.04.2018 | 09:00-11:30 | 2.5h    | S41 | Arbeit an Prototyp zur Darstellung und Platzierung einer Kugelbahn | Da noch keine 3D-Daten der Würfel vorhanden vorerst mit einfachen Würfeln als Platzhalter |
 | 03.04.2018 | 13:00-15:00 | 2h      | S41 | Arbeit an Prototyp zur Darstellung und Platzierung einer Kugelbahn | |
 | 05.04.2018 | 09:00-12:00 | 3h      | S41 | Arbeit an Prototyp zur Bauanleitung | Das Setzen von physischen Würfeln kann bei ARKit zu Ungenauigkeit und Verschiebungen führen. Muss weiter untersucht werden. |
+| 07.04.2018 | 17:00-18:00 | 1h      | Steinen | Anpassungen an Dokumentation (Struktur, Quellen bei Bildern) | |
+| 08.04.2018 | 15:30-19:00 | 3.5h    | Steinen | Arbeit an Prototyp zur Bauanleitung | |
+| 09.04.2018 | 10:00-12:00 | 2h      | Steinen | Dokumentieren von Prototyp zur Darstellung und Platzierung einer Kugelbahn | |
+| 09.04.2018 | 15:30-18:30 | 3h      | Steinen | Dokumentieren von Prototyp zur Bauanleitung | |
