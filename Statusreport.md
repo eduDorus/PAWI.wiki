@@ -27,7 +27,7 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - 3D Modelle aus externer Datei in SceneKit nutzen 
 
 ## Stand der Arbeit
-- Drei der vier definierten Arbeiten konnten erfolgreich abgeschlossen werden. Das Verfahren um zu prüfen ob sich ein physiches Element in einer augmentierten Bounding Box befindet wurde konzeptionell erarbeitet.
+- Drei der vier definierten Arbeitspakete konnten erfolgreich abgeschlossen werden. Das Verfahren um zu prüfen ob sich ein physiches Element in einer augmentierten Bounding Box befindet wurde konzeptionell erarbeitet.
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
