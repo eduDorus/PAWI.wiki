@@ -16,12 +16,12 @@
 | 26.03.2018 | 09:00-13:00 | 4h      | Luzern | Versuch eine Fläche des Cuboro Elements zu erkennen. Weitere Recherche im Internet wie dieses Problem bereits gelöst wurde. Statusprotokoll erstellt. |  |
 | 29.03.2018 | 08:45-12:15 | 3.5h      | S41 | Besprechung aktueller Pendenzen. Vorbereitung für die Sitzung. Meeting mit Herr Arnold. Planung und zuweisen der Tasks. |  |
 | 03.04.2018 | 09:15-13:00 | 3.25h      | Luzern | Prototyp initialisierung mit Swift. Anbindung der SceneView zum ViewController. |  |
-| 05.04.2018 | 09:15-12:00 | 2.25h      | S41 | Codereview von Beispielprojekt wie Gesten mir SceneKit genutzt werden. Besprechung aktueller Pendenzen. |  |
+| 05.04.2018 | 09:15-12:00 | 2.25h      | S41 | Codereview von Beispielprojekt wie Gesten mir SceneKit genutzt werden. Besprechung aktueller Pendenzen. | Vorallem die Verwendung von '?' und '!' war mir nicht ganz klar. |
 | 06.04.2018 | 13:30-17:00 | 3.5h      | Luzern | Erkennung von Flächen und hinzufügen von SceneKit Objekten. |  |
 | 07.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Implementieren von Tap- und Swipegesten. |  |
 | 07.04.2018 | 13:30-15:30 | 2h      | Luzern | Recherche wie ein Objekt relativ zur Kamera gedreht werden kann. |  |
-| 08.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Erste Implementation um Objekte relativ zur Kamera zu drehen. Verbesserung der Implementation von "DoubleTap" und "LongPress" Gesten um Objekte hinzuzufügen/löschen |  |
-| 08.04.2018 | 13:00-15:00 | 2h      | Luzern | Recherche |  |
+| 08.04.2018 | 09:30-12:00 | 2.5h      | Luzern | Erste Implementation um Objekte relativ zur Kamera zu drehen. Verbesserung der Implementation von "DoubleTap" und "LongPress" Gesten um Objekte hinzuzufügen/löschen | Wichtig ist das die relativen Koordinaten der rotierten Elemente zurückgesetzt werden. |
+| 08.04.2018 | 13:00-15:00 | 2h      | Luzern | Recherche "Erkennen ob sich innerhalb einer Bounding Box ein physischer Würfel befindet" | Es konnte Online kein Versuch gefunden werden, bei dem dieses Szenario mit ARKit und SceneKit gelöst wurde. |
 | 09.04.2018 | 08:00-12:00 | 4h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 13:00-14:00 | 1h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
