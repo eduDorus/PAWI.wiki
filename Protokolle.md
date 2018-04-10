@@ -3,20 +3,17 @@
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Vorschlag: Bauanleitung fertig machen, Bounding Box
-- Arbeitsschritte gleich priorisieren lassen
-- in 2 Wochen geplantes Ende der explorativen Phase
+- AR Bauanleitung einer Kugelbahn Würfel-für-Würfel (Fortsetzung vom Prototyp zur Bauanleitung)
+- Schrittweiser Aufbau einer augmentierten Bahn durch den Benutzer
+- Korrektur der Position durch manuelles Verschieben der cuboro Bahn und Würfeln
 
 ### Varia
-- If-Else Konstrukt in ein Enum oder einer Klasse verpacken (Strategie Pattern)
-- Umsetzung der Arbeitspakete
-  - AR Bauanleitung einer Kugelbahn Würfel-für-Würfel (Fortsetzung vom Prototyp zur Bauanleitung)
-  - Schrittweiser Aufbau einer augmentierten Bahn durch den Benutzer indem eine Seite des Elements angetippt werden kann und anschliessend ein Würfel gesetzt werden kann
-- Schiebe funktionalität der cuboro Bahn und Würfeln
+- If-Else Konstrukt zum Drehen der Würfel in ein Enum oder einer Klasse verpacken (Strategie Pattern)
 - Hit-Testing dokumentieren und im Ausblick als ein mögliches weiteres Projekt festhalten 
-- Herr Koller wird am Nachmittag im Modul WebLab eine Demo des aktuellen Stands erhalten
-- Für Demo zwecke soll eine kleine Bahn verwendet werden.
-- Anforderung: Demofilm
+- Herr Koller wird von Dorus Janssens im Modul WebLab eine Demo der aktuellen Prototypen erhalten
+- Für die Demo soll eine kleine Bahn verwendet werden
+- in 2 Wochen geplantes Ende der explorativen Phase
+- Neue Anforderung: Demofilm für die Endabgabe
 
 
 ## 27.03.2018 - Sitzung
