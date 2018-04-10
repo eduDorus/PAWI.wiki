@@ -11,7 +11,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - If-Else Konstrukt zum Drehen der Würfel in ein Enum oder einer Klasse verpacken (Strategie Pattern)
 - Hit-Testing dokumentieren und im Ausblick als ein mögliches weiteres Projekt festhalten 
 - Herr Koller wird von Dorus Janssens im Modul WebLab eine Demo der aktuellen Prototypen erhalten
-- Für die Demo soll eine kleine Bahn verwendet werden
+- Für die Demo soll eine kleine Bahn verwendet werden (ca. 4 x 4 Grundfläche)
 - in 2 Wochen geplantes Ende der explorativen Phase
 - Neue Anforderung: Demofilm für die Endabgabe
 
