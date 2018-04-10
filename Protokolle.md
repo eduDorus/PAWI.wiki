@@ -6,7 +6,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - AR Bauanleitung einer Kugelbahn Würfel-für-Würfel (Fortsetzung vom Prototyp zur Bauanleitung)
 - Schrittweiser Aufbau einer augmentierten Bahn durch den Benutzer
 - Korrektur der Position durch manuelles Verschieben der cuboro Bahn und Würfeln
-- Konzept der Demo-Applikaiton erarbeiten
+- Konzept der Demo-Applikation erarbeiten
 
 ### Varia
 - If-Else Konstrukt zum Drehen der Würfel in ein Enum oder einer Klasse verpacken (Strategie Pattern)
