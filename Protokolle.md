@@ -7,6 +7,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
 - Vorschlag: Bauanleitung fertig machen, Bounding Box
 - Arbeitsschritte gleich priorisieren lassen
+- in 2 Wochen geplantes Ende der explorativen Phase
 
 ### Varia
 
