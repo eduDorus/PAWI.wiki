@@ -1,10 +1,11 @@
 ## 10.04.2018 - Sitzung
 
-Anwesend:
+Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Fragen
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+- Vorschlag: Bauanleitung fertig machen, Bounding Box
 - Arbeitsschritte gleich priorisieren lassen
 
 ### Varia
