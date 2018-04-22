@@ -5,6 +5,23 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
+# Statusreport vom 22.04.2018
+
+## Ausgeführte Arbeiten
+- Prototypen:
+  - AR Bauanleitung Würfel-für-Würfel
+  - Schrittweiser Aufbau einer Bahn durch Benutzer
+- Grobes Konzept für Demo-App: Kernfunktionen, Mockups, Abläufe
+
+## Nächste Arbeiten
+- Ausarbeitung Konzept und Planung für Demo-App
+- Arbeit an Demo-App
+
+## Stand der Arbeit
+
+## Top-drei Risiken und Massnahmen
+
+
 # Statusreport vom 09.04.2018
 
 ## Ausgeführte Arbeiten
