@@ -5,15 +5,15 @@
 | 27.02.2018 | 13:00-14:30 | 1.5h    | S41 | Dokumentation (Vorbereitung, Aufbau) | |
 | 01.03.2018 | 09:30-12:30 | 3h    | S41 | Initialisierung der Dokumentation, Arbeitsjournale, Planungs- und Managementinstrumente | |
 | 05.03.2018 | 15:30-17:00 | 1.5h    | Steinen | Recherche | SceneKit ist ebenfalls sehr relevant (Arbeit mit 3D Objekten) |
-| 06.03.2018 | 09:30-12:30 | 3h      | S41 | Initialisierung Projektmanagement (Grobplanung), Aufbau Anforderungskatalog | 
+| 06.03.2018 | 09:30-12:30 | 3h      | S41 | Initialisierung Projektmanagement (Grobplanung), Aufbau Anforderungskatalog |
 | 06.03.2018 | 13:30-15:00 | 1.5h    | S41 | Aufbau Anforderungskatalog | Vorgehen bei Definition von Anforderungen muss diskussiert werden (da exploratives Vorgehen) |
 | 08.03.2018 | 09:30-12:30 | 3h      | S41 | Grobkonzept und Grobplanung erstellt. Planung von Projektverlauf vertieft begutachtet |  |
 | 12.03.2018 | 21:00-22:00 | 1h      | Steinen | Ergänzung Risikoliste, Aktualisierung Projektmanagement, Erstellung Statusreport | |
 | 13.03.2018 | 08:30-12:00 | 3.5h    | S41 | Weitere Fragestellungen, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aufgaben erfassen | |
 | 15.03.2018 | 09:30-12:00 | 2.5h    | S41 | Vorbereitung und Start Prototyp mit SceneKit | SceneKit und ARKit sind bereits gut/stark verknüpft |
 | 16.03.2018 | 09:00-11:00 | 2h      | Steinen | Arbeit an SceneKit Prototyp (3D Würfel erstellen, in Umgebung auf Flächen platzieren) | |
-| 20.03.2018 | 09:30-11:00 | 1.5h    | Steinen | Arbeit an SceneKit Prototyp (Würfel mit Touchevent wählen und hervorheben) 
-| 22.03.2018 | 09:30-12:00 | 2.5h    | S41 | Besprechnung der erreichten Ergebnisse, Austausch von Gelerntem, Diskussion weitere Schritte, 
+| 20.03.2018 | 09:30-11:00 | 1.5h    | Steinen | Arbeit an SceneKit Prototyp (Würfel mit Touchevent wählen und hervorheben) | |
+| 22.03.2018 | 09:30-12:00 | 2.5h    | S41 | Besprechnung der erreichten Ergebnisse, Austausch von Gelerntem, Diskussion weitere Schritte | |
 | 23.03.2018 | 10:00-11:00 | 1h      | Steinen | Recherche ARKit Framework, in Doku festhalten | Versuche mit ARHitTestResult machen um die Möglichkeiten auszuloten |
 | 26.03.2018 | 16:30-20:00 | 3.5h    | Steinen | Arbeit an SceneKit Prototyp (verschiedene Methoden 3D Würfel präzis in den Raum oder auf Fläche zu platzieren) |
 | 27.03.2018 | 08:30-12:00 | 3.5h    | S41 | Diskussion Ergebnisse, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll, Aktualisierung Projektmanagement | |
@@ -27,3 +27,11 @@
 | 08.04.2018 | 15:30-19:00 | 3.5h    | Steinen | Arbeit an Prototyp zur Bauanleitung | |
 | 09.04.2018 | 10:00-12:00 | 2h      | Steinen | Dokumentieren von Prototyp zur Darstellung und Platzierung einer Kugelbahn | |
 | 09.04.2018 | 15:30-18:30 | 3h      | Steinen | Dokumentieren von Prototyp zur Bauanleitung | |
+| 10.04.2018 | 09:00-12:00 | 3h      | S41 | Diskussion Ergebnisse, Vorbereitung Sitzung, Sitzung mit Dozent, Protokoll | |
+| 10.04.2018 | 13:30-15:30 | 2h      | S41 | Definition Prototypen, Aufgaben als GitHub Issues erfassen, Update Repository Readme | |
+| 12.04.2018 | 09:30-12:00 | 2.5h    | S41 | Dokumentation zu SceneKit und SpriteKit ergänzen, Arbeit an Prototyp zur elementweisen Bauanleitung | |
+| 17.04.2018 | 08:45-12:15 | 3.5h    | S41 | Arbeit an Prototyp zur elementweisen Bauanleitung | |
+| 17.04.2018 | 13:30-15:30 | 2h      | S41 | Arbeit an Prototyp zur elementweisen Bauanleitung (teilweise Refactoring) | |
+| 19.04.2018 | 09:00-12:00 | 3h      | S41 | Diskussion und Entwurf Demo App | |
+| 22.04.2018 | 14:00-18:00 | 4h      | Steinen | Dokumentieren von Prototyp zur elementweisen Bauanleitung, Beschreibung Demo App, Statusprotokoll erstellen | |
+
