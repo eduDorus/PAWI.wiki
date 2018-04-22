@@ -14,6 +14,7 @@
 | 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
 | 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 2 | 4 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
 | 12  | Erhalten keine oder nicht verwendbar 3D Daten von cuboro Elemente | 2 | 2 | 4 | Kontakt mit cuboro herstellen | Einfache Würfel als Platzhalter, eigene einfache Elemente mit SceneKit oder Drittanbieter Software (bspw. Blender) erstellen |
+| 13  | Präzision des Worldtrackings ist zu instabil um die Bahn auf der ausgewählten Fläche zu halten | 2 | 2 | 4 | ARKit 1.5 nutzen | Funktion um die Bahm manuell zu korrigieren |
 
 ## Legende
 - W: Wahrscheinlichkeit
@@ -31,3 +32,4 @@
 | 09.04.2018 | Dorus | Erweiterung um Risiko 11 |
 | 09.04.2018 | Lucas | Risiko 08 W heruntergestuft von 1 auf 0, iOS 11.3 / ARKit 1.5 sind veröffentlicht |
 | 22.04.2018 | Lucas | Erweiterung um Risiko 12 |
+| 22.04.2018 | Lucas & Dorus | Erweiterung um Risiko 13 |
