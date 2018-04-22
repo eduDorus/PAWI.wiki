@@ -12,14 +12,22 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
   - AR Bauanleitung Würfel-für-Würfel
   - Schrittweiser Aufbau einer Bahn durch Benutzer
 - Grobes Konzept für Demo-App: Kernfunktionen, Mockups, Abläufe
+- Herrn Koller die aktuellen Prototypen vorgeführt
 
 ## Nächste Arbeiten
-- Ausarbeitung Konzept und Planung für Demo-App
+- Ausarbeitung Konzept (u.a. Anforderungen erfassen) und Planung für Umsetzung der Demo-App
 - Arbeit an Demo-App
 
 ## Stand der Arbeit
+- Der Prototyp "Korrektur der Position durch manuelles Verschieben der cuboro Bahn und Würfeln" wurde nicht bearbeitet
+- Wir haben ein grobes Konzept für die Demo-App
 
 ## Top-drei Risiken und Massnahmen
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+| 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Toleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
+| 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 2 | 4 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
+| 12  | Erhalten keine oder nicht verwendbar 3D Daten von cuboro Elemente | 2 | 2 | 4 | Kontakt mit cuboro herstellen | Einfache Würfel als Platzhalter, eigene einfache Elemente mit SceneKit oder Drittanbieter Software (bspw. Blender) erstellen |
 
 
 # Statusreport vom 09.04.2018
