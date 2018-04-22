@@ -13,6 +13,7 @@
 | 09  | Leistung der (Test)Geräte nicht ausreichend | 1 | 2 | 2 | Technologische Anforderungen (welche Generation von iPhones/iPads) in der Recherche berücksichtigen, beim Bau von Prototypen Zeit einplanen zu Performance Tests | Code/Methoden optimieren, alternative Lösungen weiterverfolgen |
 | 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 3 | 6 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
 | 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 2 | 4 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
+| 12  | Erhalten keine oder nicht verwendbar 3D Daten von cuboro Elemente | 2 | 2 | 4 | Kontakt mit cuboro herstellen | Einfache Würfel als Platzhalter, eigene einfache Elemente mit SceneKit oder Drittanbieter Software (bspw. Blender) erstellen |
 
 ## Legende
 - W: Wahrscheinlichkeit
@@ -29,3 +30,4 @@
 | 26.03.2018 | Dorus | Risiko 07 W heruntergestuft von 2 auf 1 |
 | 09.04.2018 | Dorus | Erweiterung um Risiko 11 |
 | 09.04.2018 | Lucas | Risiko 08 W heruntergestuft von 1 auf 0, iOS 11.3 / ARKit 1.5 sind veröffentlicht |
+| 22.04.2018 | Lucas | Erweiterung um Risiko 12 |
