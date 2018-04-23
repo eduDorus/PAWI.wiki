@@ -1,3 +1,13 @@
+## 23.04.2018 - Sitzung
+
+Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
+
+### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+
+### Varia
+
+
+
 ## 10.04.2018 - Sitzung
 
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
