@@ -3,9 +3,19 @@
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+- Min. 4-5 Würfeltypen in die App interagieren
+- PDF von den neuen Mockups Herr Arnold zukommen lassen
+- Simulation vorsehen von physischer Kugel
 
 ### Varia
-
+- Constraint setzen beim löschen damit keine Inseln möglich sind
+- Demo an Herr Koller zeigen und nachfragen wie der Stand um coboro ist
+- Build und Edit mode Farblich und visuell unterscheiden
+- Rollfluss des Würfels hinterlegen und Anzeigen ob die Elemente zusammenfassen
+- PDF von LucidChart an herr Arnold weiterleiten
+- Update Mocks to more realistic Model
+- Hinzufügen von Physik eigenschaften um die Kugel zu realisieren
+- Kugel kann auch auch "angeschupst werden"
 
 
 ## 10.04.2018 - Sitzung
