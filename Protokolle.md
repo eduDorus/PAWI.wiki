@@ -3,19 +3,20 @@
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Min. 4-5 Würfeltypen in die App integrieren
+- Mockups fertigstellen
 - PDF von den neuen Mockups Herr Arnold zukommen lassen
-- Simulation mit virtueller Kugel vorsehen
-- Mocks realistischer darstellen ohne Platzhalter
-- Hinzufügen einer Physikengine prüfen um die Kugel auf der Bahn rollen zu lassen
-
+- Min. 4-5 Würfeltypen in die App integrieren
+- Fertigstellen Konzept Demo-App
+- Start Umsetzung Demo-App
 
 ### Varia
 - Constraint setzen beim Löschen der Würfel im Editiermodus, damit keine Inseln gemacht werden können
 - Demo an Herr Koller zeigen und Nachfragen ob eine Rückmeldung von cuboro eingetroffen ist
-- Build- und Editiermodus mit visuellen Elementen für den Benutzer eindeutig identifizierbar machen(z.B Farbe)
+- Build- und Editiermodus mit visuellen Elementen für den Benutzer eindeutig identifizierbar machen (z.B Farbe)
 - Mögliche Anschlusspunkte der Würfel hinterlegen und Anzeigen ob die Elemente zusammenpassen
 - Für das Demo Video kann die Kugel in X- oder Z-Richtung angeschubst werden
+- Mocks realistischer darstellen ohne Platzhalter  
+- Simulation mit virtueller Kugel vorsehen (SceneKit Physikengine)
 
 
 ## 10.04.2018 - Sitzung
