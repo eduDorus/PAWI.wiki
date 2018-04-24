@@ -34,4 +34,6 @@
 | 17.04.2018 | 13:30-15:30 | 2h      | S41 | Arbeit an Prototyp zur elementweisen Bauanleitung (teilweise Refactoring) | |
 | 19.04.2018 | 09:00-12:00 | 3h      | S41 | Diskussion und Entwurf Demo App | |
 | 22.04.2018 | 14:00-18:00 | 4h      | Steinen | Dokumentieren von Prototyp zur elementweisen Bauanleitung, Beschreibung Demo App, Statusprotokoll erstellen | |
+| 23.04.2018 | 14:30-18:00 | 3.5h    | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Versuch 3D Modelle zu importieren und nutzen | |
+| 24.04.2018 | 08:45-11:45 | 3h      | S41 | Arbeit an Konzept für Demo App, Überarbeitung Mockup | |
 
