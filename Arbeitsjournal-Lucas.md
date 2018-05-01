@@ -36,4 +36,6 @@
 | 22.04.2018 | 14:00-18:00 | 4h      | Steinen | Dokumentieren von Prototyp zur elementweisen Bauanleitung, Beschreibung Demo App, Statusprotokoll erstellen | |
 | 23.04.2018 | 14:30-18:00 | 3.5h    | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Versuch 3D Modelle zu importieren und nutzen | |
 | 24.04.2018 | 08:45-11:45 | 3h      | S41 | Arbeit an Konzept für Demo App, Überarbeitung Mockup | |
-
+| 26.04.2018 | 09:30-12:00 | 2.5h    | S41 | Arbeit an Konzept für Demo App, Fertigstellung Mockup | |
+| 01.05.2018 | 09:00-12:30 | 3.5h    | S41 | Arbeit an Konzept für Demo App (Architekturentwurf, Anforderungen definieren | |
+| 01.05.2018 | 14:00-15:00 | 1h      | S41 | Arbeit an Architekturentwurf | |
