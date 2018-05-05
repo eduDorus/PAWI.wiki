@@ -45,3 +45,4 @@
 - [ARKitCreators Subreddit](https://www.reddit.com/r/ARKitCreators/)
 - [Turi Create](https://github.com/apple/turicreate) (einfach selber ML Models kreieren für Verwendung in iOS)
 - [Awesome Core ML Models](https://github.com/likedan/Awesome-CoreML-Models) (GitHub Sammlung)
+- [VIPER mit Swift](https://medium.com/@Bytepace/viper-swift-246b8a56094a)
