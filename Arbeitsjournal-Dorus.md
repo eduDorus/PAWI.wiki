@@ -25,3 +25,12 @@
 | 09.04.2018 | 08:00-12:00 | 4h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 13:00-14:00 | 1h      | Luzern | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
+| 09.04.2018 | 19:00-20:00 | 1h      | Luzern | Projektmanagement und Statusprotokoll |  |
