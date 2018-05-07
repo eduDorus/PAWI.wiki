@@ -20,13 +20,13 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - Konzept für Demo Video erstellen
 
 ## Stand der Arbeit
-- Die definierten Arbeiten konnten erfolgreich durchgeführt werden. Ein Grundgerüst der Demo-App wurde erstellt.
+- Die definierten Arbeiten konnten erfolgreich durchgeführt werden.
 - Neue Anforderungen der Demo-App müssen durch den Auftraggeber abgenommen werden.
 
 ## Top-drei Risiken und Massnahmen
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
 |-----|--------------|---|---|--------|------------|----------|
-| 13  | Präzision des Worldtrackings ist zu instabil um die Bahn auf der ausgewählten Fläche zu halten | 2 | 2 | 4 | ARKit 1.5 nutzen | Funktion um die Bahm manuell zu korrigieren |
+| 13  | Präzision des Worldtrackings ist zu instabil um die Bahn auf der ausgewählten Fläche zu halten | 2 | 2 | 4 | ARKit 1.5 nutzen | Funktion um die Bahn manuell zu korrigieren |
 | 10  | Präzision des Tracking zu niedrig um das Cuboro Element sicher zu Tracken | 2 | 2 | 4 | Anforderungen mit einem Tolleranzbereich definieren. | Marker anbringen um die präzision des Trackings zu erhöhen. Third party Software zur erkennung des Würfels verwenden. |
 | 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
 
