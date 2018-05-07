@@ -25,17 +25,17 @@
 | 09.04.2018 | 08:00-12:00 | 4h      | S41 | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 13:00-14:00 | 1h      | S41 | Dokumentieren des Prototyps "Mit Elementen interagieren" |  |
 | 09.04.2018 | 19:00-20:00 | 1h      | S41 | Projektmanagement und Statusprotokoll |  |
-| 10.04.2018 | 08:00-10:00 | 2h      | S41 | Projektmanagement und Statusprotokoll |  |
+| 10.04.2018 | 08:00-10:00 | 2h      | S41 | Vorbereitung Meeting |  |
 | 10.04.2018 | 10:00-11:00 | 1h      | S41 | Meeting |  |
-| 10.04.2018 | 11:00-12:30 | 1.5h    | S41 | Projektmanagement und Statusprotokoll |  |
+| 10.04.2018 | 11:00-12:30 | 1.5h    | S41 | Erfassen sowie koordinieren der Aufgaben |  |
 | 12.04.2018 | 09:15-12:15 | 3h      | S41 | Projektmanagement und Statusprotokoll |  |
 | 17.04.2018 | 08:45-12:15 | 3.5h      | Luzern | Projektmanagement und Statusprotokoll |  |
 | 19.04.2018 | 09:15-12:15 | 1h      | S41 | Projektmanagement und Statusprotokoll |  |
 | 23.04.2018 | 19:00-20:00 | 1h      | S41 | Vorbereitung Meeting |  |
 | 23.04.2018 | 16:00-17:00 | 1h      | S41 | Meeting mit Herr Arnold |  |
 | 23.04.2018 | 17:00-18:00 | 1h      | S41 | Sitzung nachbesprochen und issues erstellt |  |
-| 24.04.2018 | 09:15-12:15 | 1h      | S41 | Mockups fertigstellen, Sitzungsprotokoll erstellt |  |
-| 26.04.2018 | 09:15-12:15 | 1h      | S41 | Mockups finalisiert |  |
+| 24.04.2018 | 09:15-12:15 | 3h      | S41 | Mockups fertigstellen, Sitzungsprotokoll erstellt |  |
+| 26.04.2018 | 09:15-12:15 | 3h      | S41 | Mockups finalisiert |  |
 | 01.05.2018 | 09:15-12:45 | 3.5h      | S41 | Erstellen der neuen Anforderungen der Demo-App | Muss mit dem Auftraggeber besprochen werden. |
 | 03.05.2018 | 08:45-12:15 | 3.5h      | S41 | Architektur Besprechung | MVC, MVVM oder VIPER |
 | 06.05.2018 | 08:00-13:00 | 5h      | S41 | Projektmanagement und Statusprotokoll |  |
