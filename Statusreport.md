@@ -5,6 +5,32 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
+# Statusreport vom 07.05.2018
+
+## Ausgeführte Arbeiten
+- Mockups fertiggestellt
+- PDF Version der neuen Mockups erstellt
+- Mehrere Würfeltypen in die App integriert
+- Ausarbeitung des Konzepts
+- Anforderungen an die Demo-App erstellt
+- Start Umsetzung Demo-App
+
+## Nächste Arbeiten
+- Demo-App Fertigstellen
+- Konzept für Demo Video erstellen
+
+## Stand der Arbeit
+- Grundsätzlich konnten alle Arbeiten durchgeführt werden. Ein Grundgerüst der Demo-App wurde erstellt
+- Neue Anforderungen der Demo-App müssen durch den Auftraggeber abgenommen werden
+
+## Top-drei Risiken und Massnahmen
+| Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
+|-----|--------------|---|---|--------|------------|----------|
+| 13  | Präzision des Worldtrackings ist zu instabil um die Bahn auf der ausgewählten Fläche zu halten | 2 | 2 | 4 | ARKit 1.5 nutzen | Funktion um die Bahm manuell zu korrigieren |
+| 05  | Zeitaufwand und Komplexität für Entwicklung zu hoch | 1 | 3 | 3 | eingehende Technologierecherche und Versuche | Betreuenden Dozenten informieren, um Hilfe bei Dozenten suchen, Anforderungen einschränken |
+
+
+
 # Statusreport vom 22.04.2018
 
 ## Ausgeführte Arbeiten
