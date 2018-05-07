@@ -11,9 +11,9 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 - Mockups fertiggestellt
 - PDF Version der neuen Mockups erstellt
 - Mehrere Würfeltypen in die App integriert
-- Ausarbeitung des Konzepts
+- Ausarbeitung des Demokonzepts
 - Anforderungen an die Demo-App erstellt
-- Start Umsetzung Demo-App
+- Grundstrucktur der Demo-App erstellt
 
 ## Nächste Arbeiten
 - Demo-App Fertigstellen
