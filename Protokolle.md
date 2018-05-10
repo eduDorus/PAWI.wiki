@@ -1,3 +1,35 @@
+## 08.05.2018 - Sitzung
+
+Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
+
+### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+- Demo App umsetzen
+  - englische Benutzeroberfläche, Mehrsprachigkeit nicht notwendig
+  - Architektur auf Basis VIPER ist ok, einfach nicht zuviel "Overhead" erzeugen, ein bottom-up Ansatz wäre auch ausreichend -> am Schluss ist die Funktionalität wichtig
+- Anforderungen in Dokumentation fertigstellen / Korrekturen anbringen:
+  - User Stories fortlaufend, bzw. eindeutig nummerieren
+  - bei Bauanleitung von "Schritten" nicht "Elementen" reden
+  - Anzahl integrierte Elemente: "mindestens" 4 schreiben
+  - Erstellen neuer Kugelbahn: ergänzen, dass man die Kugelbahn benennen kann, unter einem Namen speichert
+  - Platzieren neuer Element im Editor: präzisieren, wo das Platzieren möglich ist (nur valide Positionen)
+  - zusätzliche Soll oder Kann Anforderung zur Umbenennung von gespeicherten Kugelbahnen
+  - Ändern der Ausrichtung eines Element im Editor: spezifizieren, dass nur um 90° entlang der drei Achsen gedreht wird
+  - allg. Formulierungen kontrollieren und präzisieren wo nötig, darauf achten, dass sie unmissverständlich sind 
+- Mockups (UI):
+  - AR Screen überdenken: bspw. eine Navigationsbar oben inkl. zurück-Button und deutlicher Anzeige welcher Modus aktiv ist, was der nächste Schritt für den User ist (bspw. "Fläche auswählen")
+  - im Build Mode das aktuelle Element anzeigen, damit klar ist, welcher virtueller Würfel als nächstes gesetzt wird
+- Konzept für Demo Video erstellen
+
+### Varia
+- Dokumentation:
+  - Adäquate Deutsche Begriffe Anglizismen vorziehen (bspw. Speicher statt Memory oder Datei statt File)
+  - Begriffe konsistent/einheitlich verwenden
+- Die beiden Modi der App passender benennen:
+  - bisherigen Editier Modus als Build Modus, da in diesem Modus virtuelle Bahnen gebaut werden
+  - bisheriger Build Modus als Guide (oder ähnlich), da dies eine Anleitung ist
+- Laut Herrn Arnold hatte Herr Koller kürzlich wieder Kontakt mit cuboro: falls wir in den nächsten Tagen nichts hören, mal nachhaken, wie der Status ist
+
+
 ## 23.04.2018 - Sitzung
 
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
