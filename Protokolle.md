@@ -27,7 +27,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Die beiden Modi der App passender benennen:
   - bisherigen Editier Modus als Build Modus, da in diesem Modus virtuelle Bahnen gebaut werden
   - bisheriger Build Modus als Guide (oder ähnlich), da dies eine Anleitung ist
-- Laut Herrn Arnold hatte Herr Koller kürzlich wieder Kontakt mit cuboro: falls wir in den nächsten Tagen nichts hören, mal nachhaken, wie der Status ist
+- Laut Herrn Arnold hatte Herr Koller kürzlich wieder Kontakt mit cuboro. Sollten wir in den nächsten Tagen nichts hören, soll um ein Statusupdate bei Herr Koller nachgefragt werden
 
 
 ## 23.04.2018 - Sitzung
