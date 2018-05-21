@@ -1,7 +1,7 @@
 ## Risikoliste
 
 | Nr. | Beschreibung | W | A | W*A | Prävention | Reaktion | 
-|-----|--------------|---|---|--------|------------|----------|
+|-----|--------------|---|---|-----|------------|----------|
 | 01  | Ausfall eines Projektmitarbeiters | 1 | 2 | 2 | Regelmässiger Wissensaustausch und Projektmeetings, zentrale Dokumentation aller Vorgänge (GitHub) | Betreuenden Dozenten informieren und Anforderungen einschränken |
 | 02  | Projektdaten gehen verloren | 0 | 3 | 0 | Daten regelmässig sichern, Daten versionisiert auf GitHub | Daten wiederherstellen |
 | 03  | GitHub fällt aus | 1 | 1 | 1 | lokale Kopien aller Daten | auf lokalen Kopien arbeiten und auf HSLU GitLab migrieren |
@@ -15,6 +15,8 @@
 | 11  | Präzision der Hit-Tests zu niedrig um zu ermitteln ob sich ein physisches Objekt in einer augmentierten Bounding Box befindet | 2 | 2 | 4 | Bestätigen mittels einer Tapgeste oder einem Button klick. | Verschiedene Versuche durchführen um die Genauigkeit zu ermitteln. |
 | 12  | Erhalten keine oder nicht verwendbar 3D Daten von cuboro Elemente | 1 | 2 | 2 | Kontakt mit cuboro herstellen | Einfache Würfel als Platzhalter, eigene einfache Elemente mit SceneKit oder Drittanbieter Software (bspw. Blender) erstellen |
 | 13  | Präzision des Worldtrackings ist zu instabil um die Bahn auf der ausgewählten Fläche zu halten | 2 | 2 | 4 | ARKit 1.5 nutzen | Funktion um die Bahm manuell zu korrigieren |
+| 14  | Korrekte Rotation der Elemente zu komplex | 2 | 2 | 4 | - | Anzahl Rotationsachsen verringern |
+| 15  | Worldtracking bei Unterbrüchen zu instabil | 2 | 2 | 4 | Unterbrüche der Szene vermeiden | Popup statt Modal verwenden um keinen Unterbruch zu erzeugen, Benutzer über Relokalisierung informieren |
 
 ## Legende
 - W: Wahrscheinlichkeit
@@ -35,3 +37,4 @@
 | 22.04.2018 | Lucas & Dorus | Erweiterung um Risiko 13 |
 | 07.05.2018 | Lucas | Risiko 10 heruntergestuft von 3 auf 2 |
 | 07.05.2018 | Lucas | Risiko 12 heruntergestuft von 2 auf 1 |
+| 21.05.2018 | Lucas & Dorus | Erweiterung um Risiken 14-15 |
