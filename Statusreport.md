@@ -5,6 +5,26 @@ Besprechungstermine mit dem Betreuer werden individuell vereinbart und finden vo
 2. Stand der Arbeiten (Soll- / Ist-Vergleich mit der Planung), ggf. Begründung von Abweichungen
 3. Top-drei Risiken inkl. geplanter Massnahmen
 
+# Statusreport vom 21.05.2018
+
+## Ausgeführte Arbeiten
+- Anforderungen überarbeitet/fertiggestellt
+- Ausarbeitung Demo-App
+
+## Nächste Arbeiten
+- ausstehende Muss-Anforderungen fertigstellen
+- Fertigstellung UI
+- Fertigstellung Dokumentation
+- Demo Video erstellen
+
+## Stand der Arbeit
+- Funktionalität für Bauanleitung ist erstellt
+- Funktionalität für Editor ist bis auf Rotation der Elemente und Vermeidung von Inseln beim Löschen erstellt
+- UI in der Grundstruktur
+
+## Top-drei Risiken und Massnahmen
+
+
 # Statusreport vom 07.05.2018
 
 ## Ausgeführte Arbeiten
