@@ -28,6 +28,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - About im Menu aufführen (Name, Version)
 - Statisch persistieren
 - Aufgabestellung in den Anhang
+- Source dateinen im Anhang
 
 ## 08.05.2018 - Sitzung
 
