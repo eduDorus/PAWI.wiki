@@ -17,20 +17,23 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
     - Unit Tests nicht notwendig
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert
-- Löschalgorithmus fertig implementieren, sodass keine "Inseln" gebildet werden können
-- Wichtig: Dokumentation muss eine objektive Bewertung und ein persönliches Fazit (pro Student) enthalten
-- Die Projektplanung (Grobplan/Meilensteine) kann direkt in den Hauptteil der Dokumentation unter "Problemstellung"
-- In der App einen "About"-Bereich ergänzen (mit Name, Version)
-- Das Schachbrettmuster der Flächenerkennung nach Start Editor/Guide nicht mehr anzeigen, oder transparenter
+- Demo-App fertigstellen:
+  - Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert
+  - Löschalgorithmus fertig implementieren, sodass keine "Inseln" gebildet werden können
+  - Einen "About"-Bereich ergänzen (mit Name, Version)
+  - Das Schachbrettmuster der Flächenerkennung nach Start Editor/Guide nicht mehr anzeigen, oder transparenter
+- Dokumentation fertigstellen:
+  - Wichtig: Dokumentation muss eine objektive Bewertung und ein persönliches Fazit (pro Student) enthalten
+  - Die Projektplanung (Grobplan/Meilensteine) kann direkt in den Hauptteil der Dokumentation unter "Problemstellung"
+  - Protokolle, Arbeitsjournale, Risikomanagement im Anhang der Dokumentation mit abgeben aber nicht ausdrucken
+  - Aufgabestellung in den Anhang, Einleitung/Ausgangslage mit eigener Formulierung
+  - Source Dateien im Anhang (nicht nur von Prototypen/App, sondern auch von Bildern, Grafiken und Diagrammen)
+  - Den Backlog wenn möglich anhängen (vom GitHub Project nach Möglichkeit exportieren)
 
 ### Varia
 - Zum letzten Statusprotokoll: der 1. und 3. Arbeitsschritt aus "Stand der Arbeit" würde in "Ausgeführte Arbeiten" kommen, "Stand der Arbeit" sollte SOLL-IST vergleichen
 - Die Demo-App wurde vorgeführt, die App wurde zudem auf Herr Arnolds Gerät installiert
-- Protokolle, Arbeitsjournale, Risikomanagement im Anhang der Dokumentation mit abgeben aber nicht ausdrucken
 - Statisch persistieren
-- Aufgabestellung in den Anhang, Einleitung/Ausgangslage mit eigener Formulierung
-- Source Dateien im Anhang (nicht nur von Prototypen/App, sondern auch von Bildern, Grafiken und Diagrammen)
 - Herr Arnold ist bis nächste Woche noch per Mail erreichbar, in Kalenderwoche 23 (4.-8. Juni) abwesend
 - Testat erhalten, Termin für Präsentation haben wir anschliessend an die Sitzung erhalten: 25. Juni, 14.00 Uhr)
 
