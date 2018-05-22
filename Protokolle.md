@@ -22,6 +22,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
   - Löschalgorithmus fertig implementieren, sodass keine "Inseln" gebildet werden können
   - Einen "About"-Bereich ergänzen (mit Name, Version)
   - Das Schachbrettmuster der Flächenerkennung nach Start Editor/Guide nicht mehr anzeigen, oder transparenter
+  - Methoden der Klasse zur Persistierung statisch machen, nicht als Objekt benötigt
 - Dokumentation fertigstellen:
   - Wichtig: Dokumentation muss eine objektive Bewertung und ein persönliches Fazit (pro Student) enthalten
   - Die Projektplanung (Grobplan/Meilensteine) kann direkt in den Hauptteil der Dokumentation unter "Problemstellung"
@@ -34,7 +35,6 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 ### Varia
 - Zum letzten Statusprotokoll: der 1. und 3. Arbeitsschritt aus "Stand der Arbeit" würde in "Ausgeführte Arbeiten" kommen, "Stand der Arbeit" sollte SOLL-IST vergleichen
 - Die Demo-App wurde vorgeführt, die App wurde zudem auf Herr Arnolds Gerät installiert
-- Statisch persistieren
 - digitale Abgabe nicht auf CD notwendig, kann bspw. auch als Dropbox Link sein
 - Herr Arnold ist bis nächste Woche noch per Mail erreichbar, in Kalenderwoche 23 (4.-8. Juni) abwesend
 - Testat erhalten, Termin für Präsentation haben wir anschliessend an die Sitzung erhalten: 25. Juni, 14.00 Uhr)
