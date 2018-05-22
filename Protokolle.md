@@ -4,31 +4,36 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Fragen
 - Demo-App: Rotation um nur eine Achse auch akzeptabel?
-
+  - Noch einmal eine Stunde investieren, um zu sehen, ob die Rotation um alle drei Achsen nicht doch geht, bspw. mit einer Transformationsmatrix
 - Dokumentation:
   - Wie sollen die (funktionalen) Anforderungen festgehalten werden: Teil des Hauptteil (Problemstellung) oder in Anhang (Architekturdokumentation)?
     - Anforderungen können im Anhang gehandhabt werden. Sie sollen aber nicht doppelt aufgeführt werden.
   - Prototypen: die Fragestellungen und Resultate in einer Übersicht sammeln oder Teil der Prototypen Beschreibung oder gar an beiden Stellen?
-    - Kurze liste mit den Unterfangen, Erfüllungsgrad visualisieren
-
+    - Kurze Liste mit Beschreib der Unterfangen, allenfalls Erfüllungsgrad visualisieren (bspw. mit Ampelsystem)
+    - Der bisherige Aufbau zur Beschreibung der Prototypen sonst ist ok
   - Umfang des Testing: Testplan und Testprotokoll oder einfach Anforderungen validieren? Wie dokumentieren: in Hauptteil/Anhang?
-    - Anforderungen können getestet werden, es müssen 
+    - Anforderungen validieren anhand der Akzeptanzkriterien, Erfüllungsgrad prüfen und Unvollständigkeiten begründen
+    - Festhalten im Hauptteil unter "Validierung" passt
+    - Unit Tests nicht notwendig
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
-- Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert.
-- Lösch Algorithmus implementieren
-- Wichtig: Objektive Bewertung und persöhnlichs Fazit
-- Projektplanung in die Problemstellung
-- Protokolle mitabgeben aber nicht ausdrucken
-- Testat erhalten
+- Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert
+- Löschalgorithmus fertig implementieren, sodass keine "Inseln" gebildet werden können
+- Wichtig: Dokumentation muss eine objektive Bewertung und ein persönliches Fazit (pro Student) enthalten
+- Die Projektplanung (Grobplan/Meilensteine) kann direkt in den Hauptteil der Dokumentation unter "Problemstellung"
+- In der App einen "About"-Bereich ergänzen (mit Name, Version)
+- Das Schachbrettmuster der Flächenerkennung nach Start Editor/Guide nicht mehr anzeigen, oder transparenter
 
 ### Varia
-- Arbeitsschritte aus "Stand der Arbeit" in "Ausgeführte Arbeiten aufnehmen"
-- Demo wurde vorgeführt
-- About im Menu aufführen (Name, Version)
+- Zum letzten Statusprotokoll: der 1. und 3. Arbeitsschritt aus "Stand der Arbeit" würde in "Ausgeführte Arbeiten" kommen, "Stand der Arbeit" sollte SOLL-IST vergleichen
+- Die Demo-App wurde vorgeführt, die App wurde zudem auf Herr Arnolds Gerät installiert
+- Protokolle, Arbeitsjournale, Risikomanagement im Anhang der Dokumentation mit abgeben aber nicht ausdrucken
 - Statisch persistieren
-- Aufgabestellung in den Anhang
-- Source dateinen im Anhang
+- Aufgabestellung in den Anhang, Einleitung/Ausgangslage mit eigener Formulierung
+- Source Dateien im Anhang (nicht nur von Prototypen/App, sondern auch von Bildern, Grafiken und Diagrammen)
+- Herr Arnold ist bis nächste Woche noch per Mail erreichbar, in Kalenderwoche 23 (4.-8. Juni) abwesend
+- Testat erhalten, Termin für Präsentation haben wir anschliessend an die Sitzung erhalten: 25. Juni, 14.00 Uhr)
+
 
 ## 08.05.2018 - Sitzung
 
