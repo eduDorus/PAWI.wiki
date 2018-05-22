@@ -4,6 +4,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Fragen
 - Demo-App: Rotation um nur eine Achse auch akzeptabel?
+
 - Dokumentation:
   - Wie sollen die (funktionalen) Anforderungen festgehalten werden: Teil des Hauptteil (Problemstellung) oder in Anhang (Architekturdokumentation)?
     - Anforderungen können im Anhang gehandhabt werden. Sie sollen aber nicht doppelt aufgeführt werden.
@@ -15,8 +16,11 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
 - Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert.
-- Algorithmus 
-
+- Lösch Algorithmus implementieren
+- Wichtig: Objektive Bewertung und persöhnlichs Fazit
+- Projektplanung in die Problemstellung
+- Protokolle mitabgeben aber nicht ausdrucken
+- 
 
 ### Varia
 - Arbeitsschritte aus "Stand der Arbeit" in "Ausgeführte Arbeiten aufnehmen"
