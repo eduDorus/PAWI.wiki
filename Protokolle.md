@@ -3,11 +3,11 @@
 Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 
 ### Fragen
+- Demo-App: Rotation um nur eine Achse auch akzeptabel?
 - Dokumentation:
   - Wie sollen die (funktionalen) Anforderungen festgehalten werden: Teil des Hauptteil (Problemstellung) oder in Anhang (Architekturdokumentation)?
   - Prototypen: die Fragestellungen und Resultate in einer Übersicht sammeln oder Teil der Prototypen Beschreibung oder gar an beiden Stellen?
   - Umfang des Testing: Testplan und Testprotokoll oder einfach Anforderungen validieren? Wie dokumentieren: in Hauptteil/Anhang?
-- Demo-App: Rotation um nur eine Achse auch akzeptabel?
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
 
