@@ -20,7 +20,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Wichtig: Objektive Bewertung und persöhnlichs Fazit
 - Projektplanung in die Problemstellung
 - Protokolle mitabgeben aber nicht ausdrucken
-- 
+- Testat erhalten
 
 ### Varia
 - Arbeitsschritte aus "Stand der Arbeit" in "Ausgeführte Arbeiten aufnehmen"
