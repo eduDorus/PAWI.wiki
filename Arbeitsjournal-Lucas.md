@@ -50,3 +50,4 @@
 | 18.05.2018 | 08:45-11:45 | 3h      | S41 | Arbeit an Demo-App (Darstellung Kugelbahn, Verwendung realer Geometrie, Erweiterung Persistierung)
 | 21.05.2018 | 09:30-12:30 | 3h      | S41 | Arbeit an Demo-App (Bauanleitung) | |
 | 21.05.2018 | 13:30-20:30 | 7h      | S41 | Arbeit an Demo-App (Bauanleitung, UI) | |
+| 22.05.2018 | 09:00-11:30 | 2.5h    | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Nachbesprechung | |
