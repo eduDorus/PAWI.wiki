@@ -6,6 +6,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Demo-App: Rotation um nur eine Achse auch akzeptabel?
 - Dokumentation:
   - Wie sollen die (funktionalen) Anforderungen festgehalten werden: Teil des Hauptteil (Problemstellung) oder in Anhang (Architekturdokumentation)?
+    - Anforderungen können im Anhang gehandhabt werden. Sie sollen aber nicht doppelt aufgeführt werden.
   - Prototypen: die Fragestellungen und Resultate in einer Übersicht sammeln oder Teil der Prototypen Beschreibung oder gar an beiden Stellen?
     - Kurze liste mit den Unterfangen, Erfüllungsgrad visualisieren
 
@@ -22,6 +23,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Demo wurde vorgeführt
 - About im Menu aufführen (Name, Version)
 - Statisch persistieren
+- Aufgabestellung in den Anhang
 
 ## 08.05.2018 - Sitzung
 
