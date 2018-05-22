@@ -39,3 +39,14 @@
 | 26.04.2018 | 09:30-12:00 | 2.5h    | S41 | Arbeit an Konzept für Demo App, Fertigstellung Mockup | |
 | 01.05.2018 | 09:00-12:30 | 3.5h    | S41 | Arbeit an Konzept für Demo App (Architekturentwurf, Anforderungen definieren | |
 | 01.05.2018 | 14:00-15:00 | 1h      | S41 | Arbeit an Architekturentwurf | |
+| 03.05.2018 | 09:00-12:00 | 3h      | S41 | Architektur Besprechung | MVC, MVVM oder VIPER |
+| 06.05.2018 | 15:00-17:00 | 2h      | Steinen | Recherche VIPER Architektur, Bau Architektur Prototyp | |
+| 07.05.2018 | 16:00-18:30 | 2.5h    | S41 | Besprechung Demo-App Architektur | |
+| 08.05.2018 | 09:00-12:00 | 3h      | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Anpassung Anforderungen, Projektmanagement | |
+| 10.05.2018 | 15:00-19:00 | 4h      | Steinen | Dokumentation Architekturentscheide, Detaillierung der Anforderungen mit Akzeptanzkriterien, Aufbau Grundgerüst Demo-App | |
+| 15.05.2018 | 10:00-13:00 | 3h      | S41 | Arbeit an Demo-App (Persistierung, Bau der Module) | |
+| 17.05.2018 | 08:30-12:00 | 3.5h    | S41 | Arbeit an Demo-App (Allgemeine Anforderungen, Flächenerkennung, Kugelbahn Platzierung) | |
+| 17.05.2018 | 18:15-19:45 | 1.5h    | Steinen | Arbeit an Demo-App (Navigation, Menu) | |
+| 18.05.2018 | 08:45-11:45 | 3h      | S41 | Arbeit an Demo-App (Darstellung Kugelbahn, Verwendung realer Geometrie, Erweiterung Persistierung)
+| 21.05.2018 | 09:30-12:30 | 3h      | S41 | Arbeit an Demo-App (Bauanleitung) | |
+| 21.05.2018 | 13:30-20:30 | 7h      | S41 | Arbeit an Demo-App (Bauanleitung, UI) | |
