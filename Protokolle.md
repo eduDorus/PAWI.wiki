@@ -7,12 +7,21 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Dokumentation:
   - Wie sollen die (funktionalen) Anforderungen festgehalten werden: Teil des Hauptteil (Problemstellung) oder in Anhang (Architekturdokumentation)?
   - Prototypen: die Fragestellungen und Resultate in einer Übersicht sammeln oder Teil der Prototypen Beschreibung oder gar an beiden Stellen?
+    - Kurze liste mit den Unterfangen, Erfüllungsgrad visualisieren
+
   - Umfang des Testing: Testplan und Testprotokoll oder einfach Anforderungen validieren? Wie dokumentieren: in Hauptteil/Anhang?
+    - Anforderungen können getestet werden, es müssen 
 
 ### Weitere Arbeitsschritte / zu bearbeitende Fragestellungen
+- Rotation nochmals überarbeiten und allenfalls darlegen warum es nicht funktioniert.
+- Algorithmus 
+
 
 ### Varia
-
+- Arbeitsschritte aus "Stand der Arbeit" in "Ausgeführte Arbeiten aufnehmen"
+- Demo wurde vorgeführt
+- About im Menu aufführen (Name, Version)
+- Statisch persistieren
 
 ## 08.05.2018 - Sitzung
 
