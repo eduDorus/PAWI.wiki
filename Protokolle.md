@@ -29,6 +29,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
   - Aufgabestellung in den Anhang, Einleitung/Ausgangslage mit eigener Formulierung
   - Source Dateien im Anhang (nicht nur von Prototypen/App, sondern auch von Bildern, Grafiken und Diagrammen)
   - Den Backlog wenn möglich anhängen (vom GitHub Project nach Möglichkeit exportieren)
+- Demo Video erstellen
 
 ### Varia
 - Zum letzten Statusprotokoll: der 1. und 3. Arbeitsschritt aus "Stand der Arbeit" würde in "Ausgeführte Arbeiten" kommen, "Stand der Arbeit" sollte SOLL-IST vergleichen
