@@ -35,6 +35,7 @@ Anwesend: Ruedi Arnold, Lucas Schnüriger, Dorus Janssens
 - Zum letzten Statusprotokoll: der 1. und 3. Arbeitsschritt aus "Stand der Arbeit" würde in "Ausgeführte Arbeiten" kommen, "Stand der Arbeit" sollte SOLL-IST vergleichen
 - Die Demo-App wurde vorgeführt, die App wurde zudem auf Herr Arnolds Gerät installiert
 - Statisch persistieren
+- digitale Abgabe nicht auf CD notwendig, kann bspw. auch als Dropbox Link sein
 - Herr Arnold ist bis nächste Woche noch per Mail erreichbar, in Kalenderwoche 23 (4.-8. Juni) abwesend
 - Testat erhalten, Termin für Präsentation haben wir anschliessend an die Sitzung erhalten: 25. Juni, 14.00 Uhr)
 
