@@ -51,3 +51,12 @@
 | 21.05.2018 | 09:30-12:30 | 3h      | S41 | Arbeit an Demo-App (Bauanleitung) | |
 | 21.05.2018 | 13:30-20:30 | 7h      | S41 | Arbeit an Demo-App (Bauanleitung, UI) | |
 | 22.05.2018 | 09:00-11:30 | 2.5h    | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Nachbesprechung | |
+| 22.05.2018 | 13:30-15:00 | 1.5h    | S41 | Arbeit an Demo-App ("About" View implementiert | |
+| 24.05.2018 | 09:30-12:00 | 2.5h    | S41 | Arbeit an Demo-App ("About" View fertiggestellt, Debug Modushinzugefügt) | |
+| 25.05.2018 | 14:30-17:00 | 2.5h    | Steinen | Arbeit an Demo-App (Refactorings) | |
+| 26.05.2018 | 12:00-15:00 | 3h      | Steinen | Arbeit an Demo-App (Refactorings, Icons erstellen und UI fertigstellen) | |
+| 29.05.2018 | 09:15-12:15 | 3h      | S41 | Dokumentation (Architekturdokumentation fertiggestellt) | |
+| 29.05.2018 | 13:30-15:30 | 2h      | S41 | Arbeit an Demo-App (Generierung Bauanleitung rekursiv implementiert, kleine Code Refactorings) | |
+| 31.05.2018 | 15:30-18:00 | 3.5h    | Steinen | Arbeit an Demo-App (volle 3-Achsen Rotation der Elemente entwickelt, Persistierung der Rotation) | |
+| 03.06.2018 | 15:30-20:00 | 4.5h    | Steinen | Dokumentation (Lösungsvarianten und Lösungsentscheid dokumentiert, Teil zur Umsetzung begonnen) | |
+| 05.06.2018 | 10:30-12:00 | 1.5h    | Steinen | Dokmentation (Protokolle, Risikomanagement, Aufgabenstellung in Anhang ergänzt) | |
