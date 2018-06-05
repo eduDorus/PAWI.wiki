@@ -59,4 +59,6 @@
 | 29.05.2018 | 13:30-15:30 | 2h      | S41 | Arbeit an Demo-App (Generierung Bauanleitung rekursiv implementiert, kleine Code Refactorings) | |
 | 31.05.2018 | 15:30-18:00 | 3.5h    | Steinen | Arbeit an Demo-App (volle 3-Achsen Rotation der Elemente entwickelt, Persistierung der Rotation) | |
 | 03.06.2018 | 15:30-20:00 | 4.5h    | Steinen | Dokumentation (Lösungsvarianten und Lösungsentscheid dokumentiert, Teil zur Umsetzung begonnen) | |
-| 05.06.2018 | 10:30-12:00 | 1.5h    | Steinen | Dokmentation (Protokolle, Risikomanagement, Aufgabenstellung in Anhang ergänzt) | |
+| 05.06.2018 | 10:30-12:00 | 1.5h    | Steinen | Dokumentation (Protokolle, Risikomanagement, Aufgabenstellung in Anhang ergänzt) | |
+| 05.06.2018 | 14:00-19:00 | 5h      | Steinen | Dokumentation (Klassendiagramme, Text Umsetzung) | |
+| 05.06.2018 | 20:45-22:15 | 1.5h    | Steinen | Dokumentation (weitere Diagramme, Text Umsetzung) | |
