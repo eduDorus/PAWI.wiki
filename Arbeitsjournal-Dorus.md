@@ -40,3 +40,25 @@
 | 03.05.2018 | 08:45-12:15 | 3.5h      | S41 | Architektur Besprechung | MVC, MVVM oder VIPER |
 | 06.05.2018 | 08:00-13:00 | 5h      | S41 | Projektmanagement und Statusprotokoll |  |
 | 07.05.2018 | 15:00-18:30 | 3.5h      | S41 | Besprechung Demo-App Architektur  |  |
+| 08.05.2018 | 08:30-10:00 | 2h      | S41 | Vorbereitung Meeting  |  |
+| 08.05.2018 | 10:00-11:00 | 1h      | S41 | Meeting mit Herr Arnold  |  |
+| 08.05.2018 | 11:00-12:30 | 1h      | S41 | Nachbearbeitung Meeting, Besprechung des weiteren Vorgehen  |  |
+| 10.05.2018 | 11:00-12:30 | 1h      | S41 | Nachbearbeitung Meeting, Besprechung des weiteren Vorgehen, Anforderungen näher spezifiziert  |  |
+| 15.05.2018 | 8:30-12:30 | 4h      | S41 | Hinzufügen des AREditors und ElementSelect in der Demo-App  |  |
+| 17.05.2018 | 8:30-12:30 | 4h      | S41 | MarbleRunEntitiy erweitert, Editor erweitert  |  |
+| 18.05.2018 | 9:00-12:00 | 3h      | S41 | Editor erweitert  |  |
+| 18.05.2018 | 13:30-17:00 | 3.5h      | S41 | Editor erweitert  |  |
+| 21.05.2018 | 09:30-12:30 | 3h      | S41 | Arbeit an Demo-App (Editor)  |  |
+| 21.05.2018 | 13:30-20:30 | 7h      | S41 | Arbeit an Demo-App (Editor), Sitzungsprotokoll  |  |
+| 22.05.2018 | 09:00-11:30 | 2.5h    | S41 | Vorbereitung Sitzung, Sitzung mit Dozent, Nachbesprechung | |
+| 24.05.2018 | 09:30-12:00 | 2.5h    | S41 | Arbeit an Demo-App (Editor) | |
+| 29.05.2018 | 09:30-12:00 | 2.5h    | S41 | Arbeit an Demo-App (Editor) | |
+| 04.06.2018 | 10:00-12:00 | 3h    | Luzern | Dokumentation | |
+| 04.06.2018 | 13:00-18:00 | 5h    | Luzern | Dokumentation | |
+| 05.06.2018 | 09:00-12:00 | 3h    | Luzern | Dokumentation | |
+| 05.06.2018 | 13:00-17:00 | 4h    | Luzern | Dokumentation | |
+| 06.06.2018 | 9:00-12:30 | 3.5h    | S41 | Dokumentation | |
+| 06.06.2018 | 13:30-18:30 | 6h    | S41 | Dokumentation | |
+| 07.06.2018 | 04:00-07:00 | 3h    | Luzern | Dokumentation | |
+
+
