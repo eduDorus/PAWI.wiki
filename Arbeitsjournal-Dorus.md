@@ -59,6 +59,11 @@
 | 05.06.2018 | 13:00-17:00 | 4    | Luzern | Dokumentation | |
 | 06.06.2018 | 9:00-12:30 | 3.5    | S41 | Dokumentation | |
 | 06.06.2018 | 13:30-18:30 | 6    | S41 | Dokumentation | |
-| 07.06.2018 | 04:00-07:00 | 3    | Luzern | Dokumentation | |
+| 07.06.2018 | 04:00-07:00 | 3    | Luzern | Überarbeiten und erweitern der Dokumentation | |
+| 07.06.2018 | 08:30-12:00 | 3.5    | S41 | Überarbeiten und erweitern der Dokumentation | |
+| 07.06.2018 | 13:45-18:45 | 5    | S41 | Überarbeiten und erweitern der Dokumentation | |
+| 07.06.2018 | 19:45-22:30 | 2.75    | S41 | Überarbeiten und erweitern der Dokumentation | |
+| 08.06.2018 | 07:00-12:00 | 5    | S41 | Überarbeiten Dokumentation | |
+| 08.06.2018 | 13:00-16:00 | 3    | S41 | Projektabschluss | |
 
 
