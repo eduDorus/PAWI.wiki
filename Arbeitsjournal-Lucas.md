@@ -62,3 +62,10 @@
 | 05.06.2018 | 10:30-12:00 | 1.5h    | Steinen | Dokumentation (Protokolle, Risikomanagement, Aufgabenstellung in Anhang ergänzt) | |
 | 05.06.2018 | 14:00-19:00 | 5h      | Steinen | Dokumentation (Klassendiagramme, Text Umsetzung) | |
 | 05.06.2018 | 20:45-22:15 | 1.5h    | Steinen | Dokumentation (weitere Diagramme, Text Umsetzung) | |
+| 06.06.2018 | 09:00-12:30 | 3.5h    | S41 | Dokumentation | |
+| 06.06.2018 | 13:30-18:00 | 4.5h    | S41 | Dokumentation | |
+| 07.06.2018 | 08:30-12:00 | 3.5h    | S41 | Dokumentation | |
+| 07.06.2018 | 13:45-18:45 | 5h      | S41 | Überarbeiten Dokumentation | |
+| 07.06.2018 | 19:45-22:45 | 3h      | S41 | Überarbeiten Dokumentation und Demo Video | |
+| 08.06.2018 | 07:00-12:00 | 5h      | S41 | Fertigstellen Dokumentation | |
+| 08.06.2018 | 13:00-16:00 | 3h      | S41 | Projekt-Abschluss und Abgabe der Dokumentation | |
